@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T03:09:56.682529",
-  "total_tickers": 147,
+  "generated_at": "2026-12-01T09:47:45.967471",
+  "total_tickers": 148,
   "shortlist_count": 4,
-  "claude_analysis": "**Poznámka k datům:** u žádného tickeru nejsou k dispozici `recent_news`, takže pohyby (Xiaomi +4,51 %, Tencent +3,23 %, CATL +5,79 %) nedokážu vysvětlit zprávami a analyzuji jen čísla. Pole `analyst_consensus` a `analyst_target_mean` jsou prázdná. Conviction odpovídá podílu investorů (count/7) a zahrnuje i investory mimo čtyři prověřené (JeppeKirkBonde, triangulacapital).\n\n---\n\n**0700.HK — Tencent Holdings Limited**\n- Proč je zajímavá: P/E 12,4, čistá marže 29,4 %, ROE 18,9 % a růst tržeb 7,5 %. Cena 352 je o 38 % pod fair value 568,2 a jen 5,7 % nad 52w minimem 333. Drží ji 2 ze 4 prověřených investorů (smudliczek, michalhla), conviction 43 %.\n- Vstupní pásmo: 333–352. Spodek pásma je 52w minimum, horní hranice je dnešní cena po růstu o 3,23 %, takže je rozumné postupné nakupování.\n- Výstupní cíl: 1. target 460 (půlka vzdálenosti k fair value, +31 %). Stop-loss 318 (cca −9 %, pod 52w minimem).\n- Riziko: Cena je 45 % pod 52w maximem 639 a data nev",
+  "claude_analysis": "**Poznámka k datům:** u žádného tickeru nejsou k dispozici recent_news, takže jsou analýzy založené jen na číslech. Příčinu dnešních pohybů proto neznám. Všechny konkrétní cenové úrovně (vstupy, stopy, targety) jsou moje odvozené návrhy z 52w rozpětí a fair value, nikoli data z analytických zdrojů.\n\n---\n\n**0700.HK — Tencent Holdings Limited**\n- **Proč je zajímavá:** P/E 11,9, čistá marže 29,4 %, ROE 18,9 % a růst tržeb +7,5 % je nejlepší poměr kvality a ceny v celé čtveřici. Margin of safety je −40,3 % (cena 350 vs. fair value 586,4) a drží ji 3 investoři (conviction 43 %). Cena je jen ~5 % nad 52w minimem 333. Dnes −2,56 %, důvod neznám.\n- **Vstupní pásmo:** 333–350, tedy od 52w minima po aktuální cenu. Navrhuji vstoupit po částech: polovinu teď, zbytek při testu 333–340.\n- **Výstupní cíl:** První target ~470 (+34 %, zhruba půl cesty k fair value), druhý 586,4. Stop-loss ~320 (pod 52w minimem, cca −8,5 % od 350).\n- **Riziko:** Cena je blízko 52w minima a trh ji může dál diskontovat. Pokles pod 333 by znamenal, že tezi podhodnocení trh n",
   "tickers": [
     {
       "symbol": "AMZN",
@@ -19,25 +19,25 @@
         ],
         "avg_weight_pct": 4.49,
         "direction": "long",
-        "avg_profit_pct": 31.57,
+        "avg_profit_pct": 35.46,
         "conviction": 86
       },
       "quote": {
         "symbol": "AMZN",
-        "price": 254.12,
-        "change_pct": 3.9643,
-        "change_abs": 9.69,
-        "high_today": 255.275,
-        "low_today": 248.45,
-        "prev_close": 244.43,
+        "price": 258.74,
+        "change_pct": 1.818,
+        "change_abs": 4.62,
+        "high_today": 261.19,
+        "low_today": 255.6306,
+        "prev_close": 254.12,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 19.6103,
+        "pe_ttm": 20.3877,
         "pb": 6.0027,
-        "ps": 3.3144,
+        "ps": 3.4458,
         "eps_ttm": null,
         "revenue_growth": 15.35,
         "gross_margin": 51.37,
@@ -45,7 +45,7 @@
         "roe": 26.71,
         "debt_equity": 0.2172,
         "current_ratio": 1.0508,
-        "beta": 1.4995501
+        "beta": 1.5051131
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -62,7 +62,7 @@
         "name": "Amazon.com Inc",
         "sector": "Retail",
         "industry": "Retail",
-        "market_cap": 2747834.468794903,
+        "market_cap": 2797791.1935264408,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -71,13 +71,73 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "e.l.f. Beauty vs. Wendy's: Which Consumer Goods Stock Is a Better Buy for 2027? [Yahoo]",
-        "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip [Yahoo]",
-        "Meta’s (META) Muse Could Unlock a New Revenue Stream [Yahoo]",
-        "Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner” [Yahoo]",
-        "What Amazon.com (AMZN)'s UK Car Marketplace Launch Means For Shareholders [Yahoo]"
+        "'We Won't Let Amazon Play Us for Fools': Zohran Mamdani Takes Hardline Stand as Proposed New York City Delivery Law Nears Vote [Yahoo]",
+        "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO [Yahoo]",
+        "Amazon, Walmart, and Target face a troubling theft problem [Yahoo]",
+        "Cohesity Data Protection Technology Helps Extend AWS Backup to On-Premises and Self-Managed Workloads [Yahoo]",
+        "For Years, Shipping Costs Made Selling Direct Too Expensive for Many Brands. That’s Changing. [Yahoo]"
       ],
       "score": 75
+    },
+    {
+      "symbol": "1810.HK",
+      "watchlist_meta": {
+        "symbol": "1810.HK",
+        "investor_count": 4,
+        "investors": [
+          "Ouzo83",
+          "smudliczek",
+          "michalhla",
+          "JeppeKirkBonde"
+        ],
+        "avg_weight_pct": 2.48,
+        "direction": "long",
+        "avg_profit_pct": 4.96,
+        "conviction": 57
+      },
+      "quote": {
+        "symbol": "1810.HK",
+        "price": 25.65999984741211,
+        "change_pct": -3.97,
+        "change_abs": -1.06,
+        "high_today": null,
+        "low_today": null,
+        "prev_close": 26.719999313354492,
+        "high_52w": 43.63999938964844,
+        "low_52w": 21.299999237060547,
+        "source": "yfinance"
+      },
+      "fundamentals": {
+        "pe_ttm": 18.867647,
+        "pb": 2.0563667,
+        "ps": 1.5270157,
+        "eps_ttm": 1.36,
+        "revenue_growth": -0.052,
+        "gross_margin": 0.20683001,
+        "net_margin": 0.056929998,
+        "roe": 0.091520004,
+        "debt_equity": 16.687,
+        "current_ratio": 1.49,
+        "beta": 0.662
+      },
+      "analyst": {},
+      "price_target": {},
+      "profile": {
+        "name": "Xiaomi Corporation",
+        "sector": "Technology",
+        "industry": "Consumer Electronics",
+        "market_cap": 660005650432,
+        "exchange": "HKG",
+        "currency": "HKD"
+      },
+      "valuation": {
+        "fair_value": 38.08,
+        "margin_of_safety_pct": -32.6,
+        "fair_pe_method": 38.08,
+        "discount_to_sector_pe": -32.6
+      },
+      "news": [],
+      "score": 70
     },
     {
       "symbol": "NVDA",
@@ -91,27 +151,27 @@
           "thomaspj",
           "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 4.29,
+        "avg_weight_pct": 4.62,
         "direction": "long",
-        "avg_profit_pct": 209.1,
+        "avg_profit_pct": 218.77,
         "conviction": 71
       },
       "quote": {
         "symbol": "NVDA",
-        "price": 150.49,
-        "change_pct": 0.7971,
-        "change_abs": 1.19,
-        "high_today": 151.98,
-        "low_today": 145.39,
-        "prev_close": 149.3,
+        "price": 152.55,
+        "change_pct": 1.3689,
+        "change_abs": 2.06,
+        "high_today": 153.467,
+        "low_today": 146.875,
+        "prev_close": 150.49,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 15.9029,
+        "pe_ttm": 16.0297,
         "pb": 28.8075,
-        "ps": 9.9449,
+        "ps": 10.0242,
         "eps_ttm": null,
         "revenue_growth": 93.33,
         "gross_margin": 74.92,
@@ -119,7 +179,7 @@
         "roe": 106.67,
         "debt_equity": 0.0538,
         "current_ratio": 3.9053,
-        "beta": 2.4256308
+        "beta": 2.415557
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -136,7 +196,7 @@
         "name": "NVIDIA Corporation",
         "sector": "Semiconductors",
         "industry": "Semiconductors",
-        "market_cap": 3626809.074133208,
+        "market_cap": 3676455.1341971676,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -145,11 +205,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027? [Yahoo]",
-        "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027. [Yahoo]",
-        "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. [Yahoo]",
-        "3 Reasons I Might Buy More Nvidia in December [Yahoo]",
-        "Why Monte Rosa Therapeutics Stock Slumped Today [Yahoo]"
+        "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks [Yahoo]",
+        "Huang to Answer Questions on Ties to Alleged Spy, Trump [Yahoo]",
+        "Should You Buy Micron Stock Before Dec. 9? [Yahoo]",
+        "Zacks Investment Ideas feature highlights: Nvidia [Yahoo]",
+        "Prediction: These 2 Consumer Stocks Will Beat the S&P 500 in 2027. Here's Why I'd Buy Them Now. [Yahoo]"
       ],
       "score": 65
     },
@@ -167,25 +227,25 @@
         ],
         "avg_weight_pct": 3.9,
         "direction": "long",
-        "avg_profit_pct": 35.17,
+        "avg_profit_pct": 33.52,
         "conviction": 71
       },
       "quote": {
         "symbol": "MSFT",
-        "price": 492.85,
-        "change_pct": 0.596,
-        "change_abs": 2.92,
-        "high_today": 500.465,
-        "low_today": 488.83,
-        "prev_close": 489.93,
+        "price": 487.2,
+        "change_pct": -1.1464,
+        "change_abs": -5.65,
+        "high_today": 495.9,
+        "low_today": 485.79,
+        "prev_close": 492.85,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 25.5086,
+        "pe_ttm": 25.6606,
         "pb": 6.2636,
-        "ps": 10.5019,
+        "ps": 10.5644,
         "eps_ttm": null,
         "revenue_growth": 17.91,
         "gross_margin": 67.66,
@@ -193,7 +253,7 @@
         "roe": 33.21,
         "debt_equity": 0.2416,
         "current_ratio": 1.2303,
-        "beta": 1.067657
+        "beta": 1.070613
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -210,7 +270,7 @@
         "name": "Microsoft Corporation",
         "sector": "Technology",
         "industry": "Technology",
-        "market_cap": 3659999.8237517662,
+        "market_cap": 3618041.925275337,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -219,73 +279,72 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. [Yahoo]",
-        "Billionaire Chase Coleman’s Tiger Global Raised Its Cerebras Stake 48% to $790 Million [Yahoo]",
-        "Should You Pick Palantir Over Its Big Tech Rivals? [Yahoo]",
-        "Big Tech Turns Down The Volume On 'AI' [SeekingAlpha]",
-        "IREN (NasdaqGS:IREN) Stock Sees Modest Fair Value Cut After AI Cloud Sentiment Swings [Yahoo]"
+        "Zacks.com featured highlights include Micron, NVIDIA and Microsoft [Yahoo]",
+        "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO [Yahoo]",
+        "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million [Yahoo]",
+        "OpenAI and Anthropic hit the brakes: Is AI moving too fast? [Yahoo]",
+        "Is oversupply contributing to rising GPU prices, falling token costs? [Yahoo]"
       ],
       "score": 65
     },
     {
-      "symbol": "1810.HK",
+      "symbol": "0700.HK",
       "watchlist_meta": {
-        "symbol": "1810.HK",
-        "investor_count": 4,
+        "symbol": "0700.HK",
+        "investor_count": 3,
         "investors": [
-          "Ouzo83",
           "smudliczek",
           "michalhla",
-          "JeppeKirkBonde"
+          "triangulacapital"
         ],
-        "avg_weight_pct": 2.0,
+        "avg_weight_pct": 3.58,
         "direction": "long",
-        "avg_profit_pct": 15.2,
-        "conviction": 57
+        "avg_profit_pct": -17.15,
+        "conviction": 43
       },
       "quote": {
-        "symbol": "1810.HK",
-        "price": 27.799999237060547,
-        "change_pct": 4.51,
-        "change_abs": 1.2,
+        "symbol": "0700.HK",
+        "price": 350.0,
+        "change_pct": -2.56,
+        "change_abs": -9.2,
         "high_today": null,
         "low_today": null,
-        "prev_close": 26.600000381469727,
-        "high_52w": 43.63999938964844,
-        "low_52w": 21.299999237060547,
+        "prev_close": 359.20001220703125,
+        "high_52w": 639.0,
+        "low_52w": 333.0,
         "source": "yfinance"
       },
       "fundamentals": {
-        "pe_ttm": 21.060604,
-        "pb": 2.2550435,
-        "ps": 1.6543661,
-        "eps_ttm": 1.32,
-        "revenue_growth": -0.052,
-        "gross_margin": 0.20683001,
-        "net_margin": 0.056929998,
-        "roe": 0.091520004,
-        "debt_equity": 16.687,
-        "current_ratio": 1.49,
-        "beta": 0.662
+        "pe_ttm": 11.937244,
+        "pb": 2.2154212,
+        "ps": 3.9250422,
+        "eps_ttm": 29.32,
+        "revenue_growth": 0.075,
+        "gross_margin": 0.56563,
+        "net_margin": 0.29389998,
+        "roe": 0.18886,
+        "debt_equity": 43.117,
+        "current_ratio": 1.303,
+        "beta": 0.747
       },
       "analyst": {},
       "price_target": {},
       "profile": {
-        "name": "Xiaomi Corporation",
-        "sector": "Technology",
-        "industry": "Consumer Electronics",
-        "market_cap": 715048943616,
+        "name": "Tencent Holdings Limited",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "market_cap": 3151612608512,
         "exchange": "HKG",
         "currency": "HKD"
       },
       "valuation": {
-        "fair_value": 36.96,
-        "margin_of_safety_pct": -24.8,
-        "fair_pe_method": 36.96,
-        "discount_to_sector_pe": -24.8
+        "fair_value": 586.4,
+        "margin_of_safety_pct": -40.3,
+        "fair_pe_method": 586.4,
+        "discount_to_sector_pe": -40.3
       },
       "news": [],
-      "score": 58
+      "score": 60
     },
     {
       "symbol": "TSM",
@@ -300,25 +359,25 @@
         ],
         "avg_weight_pct": 4.6,
         "direction": "long",
-        "avg_profit_pct": 49.53,
+        "avg_profit_pct": 55.76,
         "conviction": 57
       },
       "quote": {
         "symbol": "TSM",
-        "price": 353.34,
-        "change_pct": 3.2132,
-        "change_abs": 11,
-        "high_today": 354.36,
-        "low_today": 344.5953,
-        "prev_close": 342.34,
+        "price": 365.37,
+        "change_pct": 3.4047,
+        "change_abs": 12.03,
+        "high_today": 369.69,
+        "low_today": 362.8,
+        "prev_close": 353.34,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 21.8321,
+        "pe_ttm": 22.1883,
         "pb": 7.2731,
-        "ps": 11.2491,
+        "ps": 11.4327,
         "eps_ttm": null,
         "revenue_growth": 36.17,
         "gross_margin": 65.85,
@@ -326,7 +385,7 @@
         "roe": 41.19,
         "debt_equity": 0.1971,
         "current_ratio": 2.618,
-        "beta": 0.90231615
+        "beta": 0.9067404
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -343,7 +402,7 @@
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
         "sector": "Semiconductors",
         "industry": "Semiconductors",
-        "market_cap": 55624919.238281,
+        "market_cap": 56532551.953125,
         "exchange": "TAIWAN STOCK EXCHANGE",
         "currency": "TWD"
       },
@@ -352,72 +411,79 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List [Yahoo]",
-        "Stanley Druckenmiller, David Tepper and 5 Other Famous Investors Own Taiwan Semiconductor. Here’s Who Sold Recently [Yahoo]",
-        "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant [Yahoo]",
-        "No Threat to TSMC Before 2028: Intel’s Foundry Gap Is Still Huge [Yahoo]",
-        "5 Strong Buy Stocks to Buy and Hold For the Next 5 Years [Yahoo]"
+        "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds [Yahoo]",
+        "Stock Picks That Billionaires Love [Yahoo]",
+        "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon [Yahoo]",
+        "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? [Yahoo]",
+        "5 Stocks That Will Make You Rich in 10 Years [Yahoo]"
       ],
       "score": 55
     },
     {
-      "symbol": "0700.HK",
+      "symbol": "ETOR",
       "watchlist_meta": {
-        "symbol": "0700.HK",
+        "symbol": "ETOR",
         "investor_count": 3,
         "investors": [
-          "smudliczek",
+          "Ctalbot44",
           "michalhla",
-          "triangulacapital"
+          "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 3.58,
+        "avg_weight_pct": 1.6,
         "direction": "long",
-        "avg_profit_pct": -16.36,
+        "avg_profit_pct": -62.39,
         "conviction": 43
       },
       "quote": {
-        "symbol": "0700.HK",
-        "price": 352.0,
-        "change_pct": 3.23,
-        "change_abs": 11.0,
-        "high_today": null,
-        "low_today": null,
-        "prev_close": 341.0,
-        "high_52w": 639.0,
-        "low_52w": 333.0,
-        "source": "yfinance"
+        "symbol": "ETOR",
+        "price": 19.12,
+        "change_pct": -4.2564,
+        "change_abs": -0.85,
+        "high_today": 20.1,
+        "low_today": 19.08,
+        "prev_close": 19.97,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 12.390003,
-        "pb": 2.2280807,
-        "ps": 3.947471,
-        "eps_ttm": 28.41,
-        "revenue_growth": 0.075,
-        "gross_margin": 0.56563,
-        "net_margin": 0.29389998,
-        "roe": 0.18886,
-        "debt_equity": 43.117,
-        "current_ratio": 1.303,
-        "beta": 0.747
+        "pe_ttm": 7.365,
+        "pb": 2.1085,
+        "ps": 0.1722,
+        "eps_ttm": null,
+        "revenue_growth": -5.72,
+        "gross_margin": 10.03,
+        "net_margin": 2.34,
+        "roe": 15.920000000000002,
+        "debt_equity": 0.0391,
+        "current_ratio": 4.8896,
+        "beta": 1.5953336
       },
-      "analyst": {},
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 3,
+        "buy": 12,
+        "hold": 6,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 21,
+        "period": "2026-11-01"
+      },
       "price_target": {},
       "profile": {
-        "name": "Tencent Holdings Limited",
-        "sector": "Communication Services",
-        "industry": "Internet Content & Information",
-        "market_cap": 3169621901312,
-        "exchange": "HKG",
-        "currency": "HKD"
+        "name": "eToro Group Ltd.",
+        "sector": "Financial Services",
+        "industry": "Financial Services",
+        "market_cap": 1548.9135964626942,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
       },
       "valuation": {
-        "fair_value": 568.2,
-        "margin_of_safety_pct": -38.0,
-        "fair_pe_method": 568.2,
-        "discount_to_sector_pe": -38.0
+        "fair_value": null,
+        "margin_of_safety_pct": null
       },
       "news": [],
-      "score": 55
+      "score": 50
     },
     {
       "symbol": "GOOG",
@@ -431,25 +497,25 @@
         ],
         "avg_weight_pct": 6.17,
         "direction": "long",
-        "avg_profit_pct": 39.73,
+        "avg_profit_pct": 50.58,
         "conviction": 43
       },
       "quote": {
         "symbol": "GOOG",
-        "price": 272.44,
-        "change_pct": 0.5388,
-        "change_abs": 1.46,
-        "high_today": 277.3,
-        "low_today": 268.2,
-        "prev_close": 270.98,
+        "price": 291.78,
+        "change_pct": 7.0988,
+        "change_abs": 19.34,
+        "high_today": 292.46,
+        "low_today": 275.95,
+        "prev_close": 272.44,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 14.2498,
+        "pe_ttm": 15.2033,
         "pb": 9.1044,
-        "ps": 7.1293,
+        "ps": 7.6063,
         "eps_ttm": null,
         "revenue_growth": 22.21,
         "gross_margin": 60.86,
@@ -457,7 +523,7 @@
         "roe": 42.620000000000005,
         "debt_equity": 0.1229,
         "current_ratio": 2.0053,
-        "beta": 1.2283908
+        "beta": 1.2371945
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -474,7 +540,7 @@
         "name": "Alphabet Inc.",
         "sector": "Media",
         "industry": "Media",
-        "market_cap": 3380358.2399999998,
+        "market_cap": 3628697.0400000005,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -483,11 +549,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip [Yahoo]",
-        "Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner” [Yahoo]",
-        "Warning for Alphabet Investors: MScience Data Show Q4 Search Revenue Tracking Below Consensus [Yahoo]",
-        "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains [Yahoo]",
-        "Alphabet Down Nearly 20%: What Would Its CEO Say? [Yahoo]"
+        "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks [Yahoo]",
+        "OpenAI Beats Anthropic’s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field [Yahoo]",
+        "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag [Yahoo]",
+        "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO [Yahoo]",
+        "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure [Yahoo]"
       ],
       "score": 45
     },
@@ -503,25 +569,25 @@
         ],
         "avg_weight_pct": 6.1,
         "direction": "long",
-        "avg_profit_pct": -8.18,
+        "avg_profit_pct": -7.6,
         "conviction": 43
       },
       "quote": {
         "symbol": "NU",
-        "price": 12.91,
-        "change_pct": 4.4498,
-        "change_abs": 0.55,
-        "high_today": 13.515,
-        "low_today": 12.86,
-        "prev_close": 12.36,
+        "price": 12.97,
+        "change_pct": 0.4648,
+        "change_abs": 0.06,
+        "high_today": 13.065,
+        "low_today": 12.84,
+        "prev_close": 12.91,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 15.9535,
+        "pe_ttm": 16.0277,
         "pb": 7.066,
-        "ps": 2.9763,
+        "ps": 2.9902,
         "eps_ttm": null,
         "revenue_growth": 49.08,
         "gross_margin": 40.94,
@@ -529,7 +595,7 @@
         "roe": 30.43,
         "debt_equity": 4.1747,
         "current_ratio": 0.1973,
-        "beta": 0.91205853
+        "beta": 0.91293937
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -546,7 +612,7 @@
         "name": "Nu Holdings Ltd.",
         "sector": "Banking",
         "industry": "Banking",
-        "market_cap": 62465.47597154935,
+        "market_cap": 62755.78902207282,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -555,11 +621,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Nu Holdings vs. SoFi: Which Fintech Powerhouse Is the Smarter Buy? [Yahoo]",
-        "Bladex (BLX) Stock Is Up 4.4% Today as Latin America Names Rally [Yahoo]",
-        "Patria Investments (PAX) Stock Is Up 6.7% Today in Broad Market Rally [Yahoo]",
-        "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck [Yahoo]",
-        "Inter (INTR) Stock Jumps 14.5% Premarket: Latin American Stocks Rally [Yahoo]"
+        "Nu Holdings (NU) Is Expanding Fast and Wall Street May Underestimate It [Yahoo]",
+        "Latest News In Digital Payment - Revolutionizing Fraud Prevention With No-Code Tool Innovation [Yahoo]",
+        "EWZ: The Trabuco Call [SeekingAlpha]",
+        "Nu Holdings (NU) Stock Gets Fair Value Trim As Analysts Recalibrate Targets [Yahoo]",
+        "Sterling Infrastructure And 2 Fast Growing Stocks To Watch [Yahoo]"
       ],
       "score": 45
     },
@@ -573,27 +639,27 @@
           "Ctalbot44",
           "thomaspj"
         ],
-        "avg_weight_pct": 5.53,
+        "avg_weight_pct": 5.54,
         "direction": "long",
-        "avg_profit_pct": 111.47,
+        "avg_profit_pct": 115.98,
         "conviction": 43
       },
       "quote": {
         "symbol": "AMD",
-        "price": 424.54,
-        "change_pct": 4.5588,
-        "change_abs": 18.51,
-        "high_today": 426.88,
-        "low_today": 398.5901,
-        "prev_close": 406.03,
+        "price": 427.78,
+        "change_pct": 0.7632,
+        "change_abs": 3.24,
+        "high_today": 437.32,
+        "low_today": 426.47,
+        "prev_close": 424.54,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 91.3877,
+        "pe_ttm": 93.014,
         "pb": 5.5719,
-        "ps": 15.3245,
+        "ps": 15.5972,
         "eps_ttm": null,
         "revenue_growth": 41.87,
         "gross_margin": 53.72,
@@ -601,7 +667,7 @@
         "roe": 11.58,
         "debt_equity": 0.0511,
         "current_ratio": 2.85,
-        "beta": 2.6715736
+        "beta": 2.6632917
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -618,7 +684,7 @@
         "name": "Advanced Micro Devices, Inc.",
         "sector": "Semiconductors",
         "industry": "Semiconductors",
-        "market_cap": 696282.6518735754,
+        "market_cap": 701596.5508770432,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -627,11 +693,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains [Yahoo]",
-        "AMD Stocks Rise Despite Erste Group Downgrade on Valuation [Yahoo]",
-        "Jim Cramer Is Still Bullish On These 5 Tech Stocks Despite AI Bear Market [Yahoo]",
-        "Not AMD. This Is the 1 Company Nvidia Should Worry About Most. [Yahoo]",
-        "Dual AI Growth Catalysts Position Advanced Micro Devices (AMD) for Revenue Acceleration [Yahoo]"
+        "How AI Design Gains Will Impact AMD Stock Investors [Yahoo]",
+        "Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds [Yahoo]",
+        "5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance [Yahoo]",
+        "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? [Yahoo]",
+        "Greg Brockman Says OpenAI’s Model Gave AMD “a Year’s Worth” of Gains in Five Months. That’s a Huge Warning for Nvidia [Yahoo]"
       ],
       "score": 45
     },
@@ -645,27 +711,27 @@
           "thomaspj",
           "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 4.36,
+        "avg_weight_pct": 4.37,
         "direction": "long",
-        "avg_profit_pct": 78.67,
+        "avg_profit_pct": 80.16,
         "conviction": 43
       },
       "quote": {
         "symbol": "META",
-        "price": 628.96,
-        "change_pct": 3.1268,
-        "change_abs": 19.07,
-        "high_today": 636.62,
-        "low_today": 620.8,
-        "prev_close": 609.89,
+        "price": 633.47,
+        "change_pct": 0.7171,
+        "change_abs": 4.51,
+        "high_today": 641.85,
+        "low_today": 621.8,
+        "prev_close": 628.96,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 20.7182,
+        "pe_ttm": 21.366,
         "pb": 7.6586,
-        "ps": 6.4528,
+        "ps": 6.6545,
         "eps_ttm": null,
         "revenue_growth": 27.53,
         "gross_margin": 81.03,
@@ -673,7 +739,7 @@
         "roe": 30.270000000000003,
         "debt_equity": 0.2759,
         "current_ratio": 2.5988,
-        "beta": 1.2596647
+        "beta": 1.2613244
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -690,7 +756,7 @@
         "name": "Meta Platforms, Inc.",
         "sector": "Media",
         "industry": "Media",
-        "market_cap": 1607773.411920012,
+        "market_cap": 1619302.0770281542,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -699,11 +765,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Meta’s (META) Muse Could Unlock a New Revenue Stream [Yahoo]",
-        "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains [Yahoo]",
-        "Can Meta's Business Pay For Its Spending? [Yahoo]",
-        "Big Tech Turns Down The Volume On 'AI' [SeekingAlpha]",
-        "Don't have time to shop Black Friday? AI will do it for you [Yahoo]"
+        "Chagee Holdings And 2 Cash Flow Stocks To Watch [Yahoo]",
+        "3 Founder Led Stocks With Earnings Growth Over 26% [Yahoo]",
+        "CoreWeave's $4.3 billion loan sends a warning to AI stock investors [Yahoo]",
+        "Stock Picks That Billionaires Love [Yahoo]",
+        "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy? [Yahoo]"
       ],
       "score": 45
     },
@@ -719,25 +785,25 @@
         ],
         "avg_weight_pct": 3.91,
         "direction": "long",
-        "avg_profit_pct": -12.78,
+        "avg_profit_pct": -13.19,
         "conviction": 43
       },
       "quote": {
         "symbol": "BABA",
-        "price": 89.68,
-        "change_pct": 3.9648,
-        "change_abs": 3.42,
-        "high_today": 90.5795,
-        "low_today": 89.4,
-        "prev_close": 86.26,
+        "price": 88.03,
+        "change_pct": -1.8399,
+        "change_abs": -1.65,
+        "high_today": 89.49,
+        "low_today": 87.94,
+        "prev_close": 89.68,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 11.9248,
-        "pb": 1.8821,
-        "ps": 1.3041,
+        "pe_ttm": 12.7721,
+        "pb": 1.8816,
+        "ps": 1.3967,
         "eps_ttm": null,
         "revenue_growth": 5.6,
         "gross_margin": 37.92,
@@ -745,7 +811,7 @@
         "roe": 10.81,
         "debt_equity": 0.2451,
         "current_ratio": 1.2821,
-        "beta": 0.4761846
+        "beta": 0.45310804
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -762,7 +828,7 @@
         "name": "Alibaba Group Holding Limited",
         "sector": "Retail",
         "industry": "Retail",
-        "market_cap": 209442.26631800065,
+        "market_cap": 224377.58124649056,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "CNY"
       },
@@ -771,11 +837,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Alibaba Stocks Climb 4.38% as Beijing Calls on State Funds to Steady Markets [Yahoo]",
-        "Nvidia freezing chip orders to four Southeast Asian countries [Yahoo]",
-        "China Stocks Jump After Beijing Soothes the Market [Yahoo]",
-        "How Does Capex-Led Margin Pressure Shape Alibaba Group Stock's Future? [Yahoo]",
-        "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Shortened Week — SPCX, PANW, HPQ In Focus (UPDATED) [Benzinga]"
+        "Is Jensen Huang's week in Washington a clearing event? [Yahoo]",
+        "Asian stocks caught between U.S. export controls and China localisation [Yahoo]",
+        "Why Is Alibaba Group Holding (BABA) In Focus After Beijing's Market Support? [Yahoo]",
+        "China’s Bargain Stores Are Getting Into Groceries. 2 Surprising Stocks to Play. [Yahoo]",
+        "MercadoLibre: A Growth Stock With A Repricing Catalyst [SeekingAlpha]"
       ],
       "score": 45
     },
@@ -789,27 +855,27 @@
           "smudliczek",
           "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 3.56,
+        "avg_weight_pct": 3.55,
         "direction": "long",
-        "avg_profit_pct": -19.15,
+        "avg_profit_pct": -15.62,
         "conviction": 43
       },
       "quote": {
         "symbol": "VST",
-        "price": 122.65,
-        "change_pct": 1.0963,
-        "change_abs": 1.33,
-        "high_today": 124.295,
-        "low_today": 120.8,
-        "prev_close": 121.32,
+        "price": 126.87,
+        "change_pct": 3.4407,
+        "change_abs": 4.22,
+        "high_today": 127.25,
+        "low_today": 124.26,
+        "prev_close": 122.65,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 14.7189,
+        "pe_ttm": 15.1282,
         "pb": 10.7245,
-        "ps": 1.9726,
+        "ps": 2.0274,
         "eps_ttm": null,
         "revenue_growth": 22.84,
         "gross_margin": 8.71458,
@@ -817,7 +883,7 @@
         "roe": 48.16,
         "debt_equity": 4.1048,
         "current_ratio": 0.777,
-        "beta": 1.4084501
+        "beta": 1.4028436
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -843,11 +909,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It [Yahoo]",
-        "Has Vistra Changed What You Own? [Yahoo]",
-        "The Nuclear Stock AI Investors Loved Is Down 33% This Year. Is Constellation Energy a Buy Now? [Yahoo]",
-        "Which Gives You More Power Demand, Exelon Or Vistra? [Yahoo]",
-        "3 AI Infrastructure Stocks That Pay You While You Wait [Yahoo]"
+        "Top 5 Electricity Infrastructure Stocks to Buy for 2027 [Yahoo]",
+        "Raised EBITDA Outlook Might Change The Case For Investing In Vistra Stock (VST) [Yahoo]",
+        "Can CEG's Completed PJM Asset Sale Improve Financial Flexibility? [Yahoo]",
+        "Is Vistra Stock Priced Right Against Its Peers? [Yahoo]",
+        "VST or PEG: Which Utility Stock Has Greater Upside Potential Now? [Yahoo]"
       ],
       "score": 45
     },
@@ -863,25 +929,25 @@
         ],
         "avg_weight_pct": 2.89,
         "direction": "long",
-        "avg_profit_pct": 69.01,
+        "avg_profit_pct": 68.63,
         "conviction": 43
       },
       "quote": {
         "symbol": "ASML",
-        "price": 1325.82,
-        "change_pct": 1.7451,
-        "change_abs": 22.74,
-        "high_today": 1330,
-        "low_today": 1291.39,
-        "prev_close": 1303.08,
+        "price": 1316.13,
+        "change_pct": -0.7309,
+        "change_abs": -9.69,
+        "high_today": 1344.76,
+        "low_today": 1315.54,
+        "prev_close": 1325.82,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 42.8351,
+        "pe_ttm": 43.9278,
         "pb": 14.5055,
-        "ps": 12.6314,
+        "ps": 12.9536,
         "eps_ttm": null,
         "revenue_growth": 9.84,
         "gross_margin": 50.71,
@@ -889,7 +955,7 @@
         "roe": 41.52,
         "debt_equity": 0.1919,
         "current_ratio": 1.2374,
-        "beta": 2.0928893
+        "beta": 2.04395
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -906,7 +972,7 @@
         "name": "ASML Holding NV",
         "sector": "Semiconductors",
         "industry": "Semiconductors",
-        "market_cap": 446234.734284,
+        "market_cap": 457617.902771,
         "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
         "currency": "EUR"
       },
@@ -915,11 +981,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Dutch Trade Minister: “The US Is Not the Boss of Veldhoven.” That’s Good News for ASML’s China Sales [Yahoo]",
-        "Is ASML Holding (ENXTAM:ASML) Undervalued As Dutch Lawmakers Push Back On US Chip Curbs? [Yahoo]",
-        "Stanley Druckenmiller, David Tepper and 5 Other Famous Investors Own Taiwan Semiconductor. Here’s Who Sold Recently [Yahoo]",
-        "ASML Stocks Edge Higher 0.07% as Dutch Government Pushes Back on U.S. Export Curbs [Yahoo]",
-        "AMD vs. ASML: As Wall Street Questions the AI Boom, Which Chip Stock Wins in 2027? [Yahoo]"
+        "Seagate (STX) Is Giving Investors Another Reason to Cheer [Yahoo]",
+        "ASML Holding N.V. (ASML) is Officially the #23 Stock Among Hedge Funds [Yahoo]",
+        "Gavin Baker Says Fast Memory Expansion Would Be “Terrible.” Micron’s Capex Is Expected to Rise 78% [Yahoo]",
+        "ASML (ASML) Sees Strong Demand Visibility Through 2028 as AI Drives Chip Investment [Yahoo]",
+        "ASML Could Lose 10% of Projected 2028 Revenue Under New U.S. Export Curbs, JPMorgan Warns [Yahoo]"
       ],
       "score": 45
     },
@@ -935,25 +1001,25 @@
         ],
         "avg_weight_pct": 2.69,
         "direction": "long",
-        "avg_profit_pct": -41.45,
+        "avg_profit_pct": -41.04,
         "conviction": 43
       },
       "quote": {
         "symbol": "NIO",
-        "price": 2.85,
-        "change_pct": 5.948,
-        "change_abs": 0.16,
-        "high_today": 2.9,
-        "low_today": 2.82,
-        "prev_close": 2.69,
+        "price": 2.89,
+        "change_pct": 1.4035,
+        "change_abs": 0.04,
+        "high_today": 2.92,
+        "low_today": 2.77,
+        "prev_close": 2.85,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
         "pe_ttm": null,
-        "pb": 17.7505,
-        "ps": 0.3737,
+        "pb": 17.7462,
+        "ps": 0.3939,
         "eps_ttm": null,
         "revenue_growth": 64.38,
         "gross_margin": 17.41,
@@ -961,7 +1027,7 @@
         "roe": -117.19,
         "debt_equity": 4.5697,
         "current_ratio": 0.9752,
-        "beta": 0.988558
+        "beta": 0.9642907
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -978,7 +1044,7 @@
         "name": "NIO Inc.",
         "sector": "Automobiles",
         "industry": "Automobiles",
-        "market_cap": 6407.89273401972,
+        "market_cap": 6757.201528990079,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "CNY"
       },
@@ -987,11 +1053,9 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "NIO And 2 Other Top EV Stocks [Yahoo]",
-        "Asian Equities Traded in the US as American Depositary Receipts Rise Sharply in Friday Trading [Yahoo]",
-        "Investors Heavily Search NIO Inc. (NIO): Here is What You Need to Know [Yahoo]",
-        "NIO Pre-Q3 Earnings Analysis: Buy, Hold or Sell the Stock Now? [Yahoo]",
-        "Beijing Calls in the 'National Team,' Silver Answers: 10 Metal Stocks To Watch Friday [Benzinga]"
+        "NIO Stock Climbs Ahead of Earnings: Will Results Support the Move? [Benzinga]",
+        "NIO Soars 16% in a Week as Chinese Stocks Rally Off the Lows. Now the Margin Has to Hold [Yahoo]",
+        "NIO And 2 Other Top EV Stocks [Yahoo]"
       ],
       "score": 45
     },
@@ -1007,17 +1071,17 @@
         ],
         "avg_weight_pct": 1.97,
         "direction": "long",
-        "avg_profit_pct": -58.96,
+        "avg_profit_pct": -55.21,
         "conviction": 43
       },
       "quote": {
         "symbol": "CRWV",
-        "price": 44.15,
-        "change_pct": 3.7115,
-        "change_abs": 1.58,
-        "high_today": 44.52,
-        "low_today": 40.8801,
-        "prev_close": 42.57,
+        "price": 47.96,
+        "change_pct": 8.6297,
+        "change_abs": 3.81,
+        "high_today": 48.97,
+        "low_today": 43.16,
+        "prev_close": 44.15,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
@@ -1025,7 +1089,7 @@
       "fundamentals": {
         "pe_ttm": null,
         "pb": 10.7,
-        "ps": 2.3948,
+        "ps": 2.4836,
         "eps_ttm": null,
         "revenue_growth": 129.56,
         "gross_margin": 66.75,
@@ -1033,7 +1097,7 @@
         "roe": -58.96,
         "debt_equity": 6.4849,
         "current_ratio": 0.4555,
-        "beta": 3.3689442
+        "beta": 3.2330725
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1050,7 +1114,7 @@
         "name": "CoreWeave, Inc.",
         "sector": "Technology",
         "industry": "Technology",
-        "market_cap": 24552.949889388066,
+        "market_cap": 26671.78993964757,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -1059,11 +1123,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Dell's Strong Results Fail to Ease Concerns About AI Spending Durability, UBS Says [Yahoo]",
-        "CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets [Yahoo]",
-        "AI Chip Stocks Roar Back -- Sandisk and Micron Lead the Rally [Yahoo]",
-        "Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access [Yahoo]",
-        "IREN Ramps Up AI Cloud: Can It Capitalize on Rising Demand? [Yahoo]"
+        "Most Asian stocks rise as traders build on tech rebound [Yahoo]",
+        "CoreWeave's $4.3 billion loan sends a warning to AI stock investors [Yahoo]",
+        "Nvidia-Backed CoreWeave May Exit Nasdaq 100; Nebius Makes The Cut [Yahoo]",
+        "Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut [Yahoo]",
+        "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways [Yahoo]"
       ],
       "score": 45
     },
@@ -1079,25 +1143,25 @@
         ],
         "avg_weight_pct": 1.93,
         "direction": "long",
-        "avg_profit_pct": 231.71,
+        "avg_profit_pct": 255.95,
         "conviction": 43
       },
       "quote": {
         "symbol": "MU",
-        "price": 646.95,
-        "change_pct": 7.6008,
-        "change_abs": 45.7,
-        "high_today": 654.44,
-        "low_today": 607.2704,
-        "prev_close": 601.25,
+        "price": 690.46,
+        "change_pct": 6.7254,
+        "change_abs": 43.51,
+        "high_today": 703.4982,
+        "low_today": 669.84,
+        "prev_close": 646.95,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 9.5895,
+        "pe_ttm": 10.3486,
         "pb": 7.8202,
-        "ps": 6.1177,
+        "ps": 6.602,
         "eps_ttm": null,
         "revenue_growth": 256.33,
         "gross_margin": 80.72,
@@ -1105,7 +1169,7 @@
         "roe": 91.77,
         "debt_equity": 0.0374,
         "current_ratio": 3.3138,
-        "beta": 2.538588
+        "beta": 2.5046709
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1122,7 +1186,7 @@
         "name": "Micron Technology, Inc.",
         "sector": "Semiconductors",
         "industry": "Semiconductors",
-        "market_cap": 828700.462317067,
+        "market_cap": 884433.9315363294,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -1131,79 +1195,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "A 60-Year-Old Who Bought 1,000 Micron Shares at $192 Just Watched Jim Cramer’s Investing Club Call It ‘Comically Cheap.’ Here’s What’s Left of His $1 Million Gain [Yahoo]",
-        "Micron Stocks Climb 4.29% as Chip Rebound Meets Tight 2027 Memory Supply [Yahoo]",
-        "Jim Cramer Is Still Bullish On These 5 Tech Stocks Despite AI Bear Market [Yahoo]",
-        "Micron CEO Expects Memory Shortages to Worsen in 2028, but TrendForce Sees Prices Falling [Yahoo]",
-        "SanDisk Stocks Jump 12.85% After Kioxia and Nvidia Stretch GPU Memory With SSDs [Yahoo]"
-      ],
-      "score": 45
-    },
-    {
-      "symbol": "ETOR",
-      "watchlist_meta": {
-        "symbol": "ETOR",
-        "investor_count": 3,
-        "investors": [
-          "Ctalbot44",
-          "michalhla",
-          "JeppeKirkBonde"
-        ],
-        "avg_weight_pct": 1.6,
-        "direction": "long",
-        "avg_profit_pct": -60.66,
-        "conviction": 43
-      },
-      "quote": {
-        "symbol": "ETOR",
-        "price": 19.97,
-        "change_pct": 1.5768,
-        "change_abs": 0.31,
-        "high_today": 20.28,
-        "low_today": 19.82,
-        "prev_close": 19.66,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 6.0918,
-        "pb": 2.1085,
-        "ps": 0.1325,
-        "eps_ttm": null,
-        "revenue_growth": 105.49,
-        "gross_margin": 8.07,
-        "net_margin": 2.17,
-        "roe": 18.970000000000002,
-        "debt_equity": 0.0391,
-        "current_ratio": 4.8896,
-        "beta": 1.5975345
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 3,
-        "buy": 12,
-        "hold": 6,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 21,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "eToro Group Ltd.",
-        "sector": "Financial Services",
-        "industry": "Financial Services",
-        "market_cap": 1617.7722455147507,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Showdown between Alberta and TC Energy [Yahoo]"
+        "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’ [Yahoo]",
+        "Should You Buy Micron Stock Before Dec. 9? [Yahoo]",
+        "MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028 Peak [Yahoo]",
+        "Asian shares trade mixed after technology stocks led gains on Wall Street [Yahoo]",
+        "Micron Technology (MU) is Officially the #10 Stock Among Hedge Funds [Yahoo]"
       ],
       "score": 45
     },
@@ -1218,7 +1214,7 @@
         ],
         "avg_weight_pct": 2.65,
         "direction": "long",
-        "avg_profit_pct": -21.73,
+        "avg_profit_pct": -22.98,
         "conviction": 29
       },
       "quote": {
@@ -1238,12 +1234,12 @@
         "pb": 0.003502729,
         "ps": null,
         "eps_ttm": 3.96,
-        "revenue_growth": 0.264,
-        "gross_margin": 0.56171,
-        "net_margin": 0.28212,
-        "roe": 0.26548,
-        "debt_equity": 6.622,
-        "current_ratio": 1.902,
+        "revenue_growth": 0.259,
+        "gross_margin": 0.56909,
+        "net_margin": 0.23674,
+        "roe": 0.23614,
+        "debt_equity": 4.534,
+        "current_ratio": 3.083,
         "beta": 0.475
       },
       "analyst": {},
@@ -1276,27 +1272,27 @@
           "Ctalbot44",
           "thomaspj"
         ],
-        "avg_weight_pct": 6.22,
+        "avg_weight_pct": 6.23,
         "direction": "long",
-        "avg_profit_pct": 59.33,
+        "avg_profit_pct": 62.01,
         "conviction": 57
       },
       "quote": {
         "symbol": "RR.L",
-        "price": 1310.0,
-        "change_pct": 1.35,
-        "change_abs": 17.4,
+        "price": 1332.894287109375,
+        "change_pct": 0.61,
+        "change_abs": 8.0942,
         "high_today": null,
         "low_today": null,
-        "prev_close": 1292.5999755859375,
+        "prev_close": 1324.800048828125,
         "high_52w": 1586.0,
         "low_52w": 990.0,
         "source": "yfinance"
       },
       "fundamentals": {
-        "pe_ttm": 36.38889,
-        "pb": 38.19242,
-        "ps": 4.62003,
+        "pe_ttm": 37.02484,
+        "pb": 38.859894,
+        "ps": 4.7007723,
         "eps_ttm": 0.36,
         "revenue_growth": 0.206,
         "gross_margin": 0.28802,
@@ -1312,17 +1308,159 @@
         "name": "Rolls-Royce Holdings plc",
         "sector": "Industrials",
         "industry": "Aerospace & Defense",
-        "market_cap": 107022991360,
+        "market_cap": 108893388800,
         "exchange": "LSE",
         "currency": "GBp"
       },
       "valuation": {
         "fair_value": 7.2,
-        "margin_of_safety_pct": 18094.4,
+        "margin_of_safety_pct": 18412.4,
         "fair_pe_method": 7.2,
-        "discount_to_sector_pe": 18094.4
+        "discount_to_sector_pe": 18412.4
       },
       "news": [],
+      "score": 40
+    },
+    {
+      "symbol": "PLTR",
+      "watchlist_meta": {
+        "symbol": "PLTR",
+        "investor_count": 2,
+        "investors": [
+          "thomaspj",
+          "JeppeKirkBonde"
+        ],
+        "avg_weight_pct": 6.29,
+        "direction": "long",
+        "avg_profit_pct": 876.13,
+        "conviction": 29
+      },
+      "quote": {
+        "symbol": "PLTR",
+        "price": 168.39,
+        "change_pct": -2.1955,
+        "change_abs": -3.78,
+        "high_today": 174.17,
+        "low_today": 168.29,
+        "prev_close": 172.17,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 110.5815,
+        "pb": 57.3495,
+        "ps": 55.6697,
+        "eps_ttm": null,
+        "revenue_growth": 87.06,
+        "gross_margin": 84.74,
+        "net_margin": 50.34,
+        "roe": 39.839999999999996,
+        "debt_equity": 0,
+        "current_ratio": 7.1098,
+        "beta": 1.71576
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 12,
+        "buy": 19,
+        "hold": 8,
+        "sell": 1,
+        "strong_sell": 1,
+        "total": 41,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "Palantir Technologies Inc.",
+        "sector": "Technology",
+        "industry": "Technology",
+        "market_cap": 405735.24978169,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Palantir Gets Two Wall Street Buy Calls: Bernstein Sees $100B AI Opportunity, Stifel Bets On Sovereign AI [Yahoo]",
+        "The Market Just Gave Up All of Its Gains From This Year. Is a Market Crash Around the Corner? [Yahoo]",
+        "Why Palantir Stock Just Caught 2 More Bullish Calls [Yahoo]",
+        "Palantir Technologies Stock: Is It a Buy at Less Than $175? [Yahoo]",
+        "Is Jensen Huang's week in Washington a clearing event? [Yahoo]"
+      ],
+      "score": 40
+    },
+    {
+      "symbol": "NOW",
+      "watchlist_meta": {
+        "symbol": "NOW",
+        "investor_count": 2,
+        "investors": [
+          "Ouzo83",
+          "smudliczek"
+        ],
+        "avg_weight_pct": 1.5,
+        "direction": "long",
+        "avg_profit_pct": 3.33,
+        "conviction": 29
+      },
+      "quote": {
+        "symbol": "NOW",
+        "price": 90.68,
+        "change_pct": -2.2845,
+        "change_abs": -2.12,
+        "high_today": 92.295,
+        "low_today": 89.87,
+        "prev_close": 92.8,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 66.6619,
+        "pb": 12.2702,
+        "ps": 6.2424,
+        "eps_ttm": null,
+        "revenue_growth": 21.82,
+        "gross_margin": 73.08,
+        "net_margin": 9.36,
+        "roe": 11.49,
+        "debt_equity": 0.115,
+        "current_ratio": 1.0027,
+        "beta": 1.033893
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 16,
+        "buy": 31,
+        "hold": 3,
+        "sell": 2,
+        "strong_sell": 0,
+        "total": 52,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "ServiceNow, Inc.",
+        "sector": "Technology",
+        "industry": "Technology",
+        "market_cap": 94125.8430956276,
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "3 US Stocks Built To Handle Higher Rates Better Than Most [Yahoo]",
+        "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn [Yahoo]",
+        "FRSH Eyes Enterprise Expansion Through AI & Multi-Product Adoption [Yahoo]",
+        "Has Buying The Dip In ServiceNow Stock Paid Off? [Yahoo]",
+        "ServiceNow: The Numbers Tell Two Stories, And One Says Buy [SeekingAlpha]"
+      ],
       "score": 40
     },
     {
@@ -1337,25 +1475,25 @@
         ],
         "avg_weight_pct": 1.56,
         "direction": "long",
-        "avg_profit_pct": 38.12,
+        "avg_profit_pct": 38.45,
         "conviction": 43
       },
       "quote": {
         "symbol": "LMT",
-        "price": 605.88,
-        "change_pct": 1.1081,
-        "change_abs": 6.64,
-        "high_today": 606.48,
-        "low_today": 599.63,
-        "prev_close": 599.24,
+        "price": 610.65,
+        "change_pct": 0.7873,
+        "change_abs": 4.77,
+        "high_today": 610.65,
+        "low_today": 601.7,
+        "prev_close": 605.88,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 21.3826,
+        "pe_ttm": 21.3742,
         "pb": 16.6523,
-        "ps": 1.7603,
+        "ps": 1.7596,
         "eps_ttm": null,
         "revenue_growth": 7.86,
         "gross_margin": 11.73,
@@ -1363,7 +1501,7 @@
         "roe": 78.85,
         "debt_equity": 3.2287,
         "current_ratio": 1.0869,
-        "beta": 0.11046968
+        "beta": 0.09867219
       },
       "analyst": {
         "consensus": "Buy",
@@ -1380,7 +1518,7 @@
         "name": "Lockheed Martin Corporation",
         "sector": "Aerospace & Defense",
         "industry": "Aerospace & Defense",
-        "market_cap": 139961.0881977861,
+        "market_cap": 141062.98374134133,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -1389,11 +1527,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "What Lockheed Martin Buyers Were Betting On [Yahoo]",
-        "National Presto (NPK) Stock Is Up 4.9% Today Without Company News [Yahoo]",
-        "The Dividend Portfolio It Takes to Pay $85,000 a Year [Yahoo]",
-        "Global Hypersonic Defense Market Report 2026: Trends and Forecast to 2030 | Capitalize on 17.9% CAGR as Lockheed Martin, RTX, Northrop Grumman, and Boeing Scale AI Defense [Yahoo]",
-        "Global Weapon Systems Market Intelligence Report 2026-2030: Growth and Strategic Forecast | Lockheed Martin, RTX, BAE Systems, Rheinmetall Accelerate Hypersonic, Directed Energy and Counter-UAV Defense [Yahoo]"
+        "LMT or HWM: Which Is the Better Value Stock Right Now? [Yahoo]",
+        "Global Drone Simulator Market Report 2026: Size, Share, Trends, and Forecast to 2030 | Capitalize on AI and Virtual Flight Testing with Boeing, Lockheed Martin, NVIDIA, and CAE [Yahoo]",
+        "Ken Fisher and 11 Other Big Funds Bought Lockheed Martin Last Quarter, While 5 Sold. Who’s Right? [Yahoo]",
+        "Global Defensive Electronic Countermeasure Market Size and Forecast, 2026-2035 Featuring Profiles of Northrop Grumman, BAE Systems, Raytheon Technologies, L3Harris Technologies, Thales, Lockheed Martin, Chemring Group [Yahoo]",
+        "$400,000 in These 5 Dividend Growth Stocks Could Pay Over $12,000 a Year and More Over Time [Yahoo]"
       ],
       "score": 38
     },
@@ -1408,26 +1546,26 @@
         ],
         "avg_weight_pct": 3.79,
         "direction": "long",
-        "avg_profit_pct": -13.65,
+        "avg_profit_pct": -9.41,
         "conviction": 29
       },
       "quote": {
         "symbol": "3750.HK",
-        "price": 314.20001220703125,
-        "change_pct": 5.79,
-        "change_abs": 17.2,
+        "price": 329.0,
+        "change_pct": 2.56,
+        "change_abs": 8.2,
         "high_today": null,
         "low_today": null,
-        "prev_close": 297.0,
+        "prev_close": 320.79998779296875,
         "high_52w": 794.5,
         "low_52w": 292.20001220703125,
         "source": "yfinance"
       },
       "fundamentals": {
-        "pe_ttm": 14.393038,
-        "pb": 3.1779444,
-        "ps": 2.4947898,
-        "eps_ttm": 21.83,
+        "pe_ttm": 14.826498,
+        "pb": 3.3276374,
+        "ps": 2.6123037,
+        "eps_ttm": 22.19,
         "revenue_growth": 0.586,
         "gross_margin": 0.23159,
         "net_margin": 0.15048,
@@ -1442,88 +1580,18 @@
         "name": "Contemporary Amperex Technology Co., Limited",
         "sector": "Industrials",
         "industry": "Electrical Equipment & Parts",
-        "market_cap": 1453881950208,
+        "market_cap": 1522365104128,
         "exchange": "HKG",
         "currency": "HKD"
       },
       "valuation": {
-        "fair_value": 436.6,
-        "margin_of_safety_pct": -28.0,
-        "fair_pe_method": 436.6,
-        "discount_to_sector_pe": -28.0
+        "fair_value": 443.8,
+        "margin_of_safety_pct": -25.9,
+        "fair_pe_method": 443.8,
+        "discount_to_sector_pe": -25.9
       },
       "news": [],
       "score": 38
-    },
-    {
-      "symbol": "VRTX",
-      "watchlist_meta": {
-        "symbol": "VRTX",
-        "investor_count": 1,
-        "investors": [
-          "JeppeKirkBonde"
-        ],
-        "avg_weight_pct": 1.81,
-        "direction": "long",
-        "avg_profit_pct": 91.8,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "VRTX",
-        "price": 534.57,
-        "change_pct": -5.2382,
-        "change_abs": -29.55,
-        "high_today": 535.455,
-        "low_today": 502.9006,
-        "prev_close": 564.12,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 34.5751,
-        "pb": 6.1624,
-        "ps": 10.6139,
-        "eps_ttm": null,
-        "revenue_growth": 10.48,
-        "gross_margin": 85.57,
-        "net_margin": 30.7,
-        "roe": 20.080000000000002,
-        "debt_equity": 0.006,
-        "current_ratio": 2.9009,
-        "beta": 0.22866987
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 12,
-        "buy": 20,
-        "hold": 6,
-        "sell": 0,
-        "strong_sell": 1,
-        "total": 39,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "Vertex Pharmaceuticals Incorporated",
-        "sector": "Biotechnology",
-        "industry": "Biotechnology",
-        "market_cap": 141654.24,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Review Delay May Give Vera Therapeutics Stock More Time To Build TRUTAKNA Share [Yahoo]",
-        "Vertex Stocks Fall 7.06% as FDA Pushes Kidney Drug Decision to 2027 [Yahoo]",
-        "Here's Why Vera Therapeutics Stock Surged Today (Hint: It's Not Great News For Vertex Shareholders) [Yahoo]",
-        "Vertex shares drop after FDA delays kidney drug decision [Yahoo]",
-        "Citi Says Vertex’s Povetacicept Delay Is ‘Not Thesis Changing,’ Maintains Its ‘Buy’ Rating [Yahoo]"
-      ],
-      "score": 37
     },
     {
       "symbol": "OCGN",
@@ -1535,17 +1603,17 @@
         ],
         "avg_weight_pct": 0.93,
         "direction": "long",
-        "avg_profit_pct": -70.49,
+        "avg_profit_pct": -71.79,
         "conviction": 14
       },
       "quote": {
         "symbol": "OCGN",
-        "price": 0.783,
-        "change_pct": -7.2495,
-        "change_abs": -0.0612,
-        "high_today": 0.875,
-        "low_today": 0.7601,
-        "prev_close": 0.8442,
+        "price": 0.7366,
+        "change_pct": -5.9259,
+        "change_abs": -0.0464,
+        "high_today": 0.7923,
+        "low_today": 0.6892,
+        "prev_close": 0.783,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
@@ -1553,7 +1621,7 @@
       "fundamentals": {
         "pe_ttm": null,
         "pb": 7.9142,
-        "ps": 53.4346,
+        "ps": 48.4495,
         "eps_ttm": null,
         "revenue_growth": -7.41,
         "gross_margin": null,
@@ -1561,7 +1629,7 @@
         "roe": -1306.71,
         "debt_equity": 0.9676,
         "current_ratio": 1.0563,
-        "beta": 1.8850387
+        "beta": 1.9700496
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1578,7 +1646,7 @@
         "name": "Ocugen, Inc.",
         "sector": "Biotechnology",
         "industry": "Biotechnology",
-        "market_cap": 265.67705692963756,
+        "market_cap": 249.93322387407414,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -1600,17 +1668,17 @@
         ],
         "avg_weight_pct": 10.73,
         "direction": "long",
-        "avg_profit_pct": -7.3,
+        "avg_profit_pct": -1.47,
         "conviction": 29
       },
       "quote": {
         "symbol": "GEV",
-        "price": 735.31,
-        "change_pct": 2.8406,
-        "change_abs": 20.31,
-        "high_today": 742.24,
-        "low_today": 721.1,
-        "prev_close": 715,
+        "price": 776.26,
+        "change_pct": 5.5691,
+        "change_abs": 40.95,
+        "high_today": 777.5,
+        "low_today": 752.8,
+        "prev_close": 735.31,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
@@ -1626,7 +1694,7 @@
         "roe": 85.61,
         "debt_equity": 0.0293,
         "current_ratio": 0.9815,
-        "beta": 1.322475
+        "beta": 1.2574131
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1643,7 +1711,7 @@
         "name": "GE Vernova Inc.",
         "sector": "Electrical Equipment",
         "industry": "Electrical Equipment",
-        "market_cap": 194619.69118630272,
+        "market_cap": 205458.21623339874,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -1652,82 +1720,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "GE Vernova’s Backlog Reached $197 Billion. Can It Turn Orders Into Earnings? [Yahoo]",
-        "GE Vernova Dropped Another 11% This Month: It Will Gain 95% Within 12 Months Predicts One Wall Street Pro [Yahoo]",
-        "GE Vernova (GEV) Down 19.5% Since Last Earnings Report: Can It Rebound? [Yahoo]",
-        "George Soros, Ken Fisher and 3 Other Big Funds Sold KKR Last Quarter, While 8 Bought. Who’s Right? [Yahoo]",
-        "Which Dates Could Move GE Vernova Stock The Most? [Yahoo]"
-      ],
-      "score": 35
-    },
-    {
-      "symbol": "PLTR",
-      "watchlist_meta": {
-        "symbol": "PLTR",
-        "investor_count": 2,
-        "investors": [
-          "thomaspj",
-          "JeppeKirkBonde"
-        ],
-        "avg_weight_pct": 6.28,
-        "direction": "long",
-        "avg_profit_pct": 884.57,
-        "conviction": 29
-      },
-      "quote": {
-        "symbol": "PLTR",
-        "price": 172.17,
-        "change_pct": 5.2448,
-        "change_abs": 8.58,
-        "high_today": 173.22,
-        "low_today": 164.8,
-        "prev_close": 163.59,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 113.0639,
-        "pb": 57.3495,
-        "ps": 56.9194,
-        "eps_ttm": null,
-        "revenue_growth": 87.06,
-        "gross_margin": 84.74,
-        "net_margin": 50.34,
-        "roe": 39.839999999999996,
-        "debt_equity": 0,
-        "current_ratio": 7.1098,
-        "beta": 1.7323258
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 12,
-        "buy": 19,
-        "hold": 8,
-        "sell": 1,
-        "strong_sell": 1,
-        "total": 41,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "Palantir Technologies Inc.",
-        "sector": "Technology",
-        "industry": "Technology",
-        "market_cap": 414843.14468826586,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Palantir's new military AI deal has a surprising catch [Yahoo]",
-        "Palantir Stock (PLTR) Has No Room for Error at This Valuation [Yahoo]",
-        "Should You Pick Palantir Over Its Big Tech Rivals? [Yahoo]",
-        "Palantir Stocks Climb 3.72% on $300 Million Poland Defense AI Deal [Yahoo]",
-        "Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push [Yahoo]"
+        "Seagate (STX) Is Giving Investors Another Reason to Cheer [Yahoo]",
+        "What Does GE Vernova (GEV) Mean For Investors After New York's $228 Million Wind Push? [Yahoo]",
+        "Top 5 Electricity Infrastructure Stocks to Buy for 2027 [Yahoo]",
+        "Top Analyst Reports for Tesla, GE Vernova & Vertex [Yahoo]",
+        "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase [Yahoo]"
       ],
       "score": 35
     },
@@ -1742,25 +1739,25 @@
         ],
         "avg_weight_pct": 3.31,
         "direction": "long",
-        "avg_profit_pct": 21.91,
+        "avg_profit_pct": 20.31,
         "conviction": 29
       },
       "quote": {
         "symbol": "J",
-        "price": 146.57,
-        "change_pct": 0.7423,
-        "change_abs": 1.08,
-        "high_today": 149.17,
-        "low_today": 145.69,
-        "prev_close": 145.49,
+        "price": 144.66,
+        "change_pct": -1.3031,
+        "change_abs": -1.91,
+        "high_today": 148.27,
+        "low_today": 144.57,
+        "prev_close": 146.57,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 44.6059,
+        "pe_ttm": 44.1113,
         "pb": 4.8305,
-        "ps": 1.0791,
+        "ps": 1.0671,
         "eps_ttm": null,
         "revenue_growth": 31.15,
         "gross_margin": 20.84,
@@ -1768,7 +1765,7 @@
         "roe": 11.44,
         "debt_equity": 1.0704,
         "current_ratio": 1.2779,
-        "beta": 0.71884835
+        "beta": 0.7173288
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1785,7 +1782,7 @@
         "name": "Jacobs Solutions Inc",
         "sector": "Professional Services",
         "industry": "Professional Services",
-        "market_cap": 17024.36132504502,
+        "market_cap": 16802.511696553047,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -1794,11 +1791,8 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "ETFs Are Net Sellers of Jacobs Solutions (J) on Nov. 25 [Yahoo]",
-        "S&P 500 Top Movers: November 25, 2026 Gainers and Losers [ChartMill]",
-        "Jacobs (J) Stock Is Down 5.7% Today: AI-Led Market Selloff [Yahoo]",
-        "Do Wall Street Analysts Like Jacobs Solutions Stock? [Yahoo]",
-        "Argus Research Maintains Buy on Jacobs Solutions, Raises Price Target to $180 [Benzinga]"
+        "Jacobs selected for advanced wastewater treatment upgrade in Denmark [Yahoo]",
+        "Jacobs Awarded Eight-Year Framework Agreement For New Activated Sludge Wastewater Treatment System In Denmark; Terms Not Disclosed [Benzinga]"
       ],
       "score": 35
     },
@@ -1813,25 +1807,25 @@
         ],
         "avg_weight_pct": 2.77,
         "direction": "long",
-        "avg_profit_pct": 114.06,
+        "avg_profit_pct": 123.53,
         "conviction": 29
       },
       "quote": {
         "symbol": "DELL",
-        "price": 316.96,
-        "change_pct": 6.699,
-        "change_abs": 19.9,
-        "high_today": 317.5,
-        "low_today": 297.1,
-        "prev_close": 297.06,
+        "price": 328.4,
+        "change_pct": 3.6093,
+        "change_abs": 11.44,
+        "high_today": 337,
+        "low_today": 324.26,
+        "prev_close": 316.96,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 12.9992,
+        "pe_ttm": 13.4213,
         "pb": 18.5202,
-        "ps": 1.125,
+        "ps": 1.1616,
         "eps_ttm": null,
         "revenue_growth": 72.09,
         "gross_margin": 20.04,
@@ -1839,7 +1833,7 @@
         "roe": 130.7,
         "debt_equity": 13.2911,
         "current_ratio": 0.9104,
-        "beta": 1.6026193
+        "beta": 1.5617971
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1856,7 +1850,7 @@
         "name": "Dell Technologies Inc",
         "sector": "Technology",
         "industry": "Technology",
-        "market_cap": 201527.2104435645,
+        "market_cap": 208800.90443309693,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -1865,11 +1859,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip [Yahoo]",
-        "Why DELL Stock Is Rising Today — and Why Analysts Still See 70%+ Upside [Yahoo]",
-        "Don't have time to shop Black Friday? AI will do it for you [Yahoo]",
-        "Dell Stocks Jump 5.28% as $132.3 Billion AI Backlog Keeps Buyers Coming [Yahoo]",
-        "Dell's Strong Results Fail to Ease Concerns About AI Spending Durability, UBS Says [Yahoo]"
+        "Is Jensen Huang's week in Washington a clearing event? [Yahoo]",
+        "Dell Stock Outlook: Durable Demand, Low Valuation Make the Dip Worth Buying [Yahoo]",
+        "How to sign up for, claim Trump accounts for kids [Yahoo]",
+        "Amazon is coming for Nvidia. Does it stand a chance? [Yahoo]",
+        "Dell Technologies Stocks Jump 5.86% as AI Server Rebound Spotlights $132 Billion Backlog [Yahoo]"
       ],
       "score": 35
     },
@@ -1884,25 +1878,25 @@
         ],
         "avg_weight_pct": 2.76,
         "direction": "long",
-        "avg_profit_pct": 47.89,
+        "avg_profit_pct": 45.78,
         "conviction": 29
       },
       "quote": {
         "symbol": "AAPL",
-        "price": 358.54,
-        "change_pct": 0.8324,
-        "change_abs": 2.96,
-        "high_today": 359.5,
-        "low_today": 355.64,
-        "prev_close": 355.58,
+        "price": 354,
+        "change_pct": -1.2662,
+        "change_abs": -4.54,
+        "high_today": 359.44,
+        "low_today": 352.11,
+        "prev_close": 358.54,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 39.4928,
+        "pe_ttm": 38.8859,
         "pb": 44.0587,
-        "ps": 10.9014,
+        "ps": 10.7339,
         "eps_ttm": null,
         "revenue_growth": 15.06,
         "gross_margin": 48.79,
@@ -1910,7 +1904,7 @@
         "roe": 127.61,
         "debt_equity": 0.7277,
         "current_ratio": 1.0232,
-        "beta": 1.051258
+        "beta": 1.0643576
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1927,7 +1921,7 @@
         "name": "Apple Inc.",
         "sector": "Technology",
         "industry": "Technology",
-        "market_cap": 5210368.208670868,
+        "market_cap": 5144392.423385183,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -1936,11 +1930,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027? [Yahoo]",
-        "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. [Yahoo]",
-        "OpenAI says a spy handed Apple secret plans for AI devices that could 'outcompete' the iPhone maker on its 'own turf' [Yahoo]",
-        "2027 smartphone market outlook: Apple to outperform as shipments fall 5% [Yahoo]",
-        "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus [Yahoo]"
+        "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks [Yahoo]",
+        "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. [Yahoo]",
+        "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick. [Yahoo]",
+        "QQQE’s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years [Yahoo]",
+        "Why Moving Fast is the Secret [Yahoo]"
       ],
       "score": 35
     },
@@ -1955,25 +1949,25 @@
         ],
         "avg_weight_pct": 2.67,
         "direction": "long",
-        "avg_profit_pct": 82.34,
+        "avg_profit_pct": 82.24,
         "conviction": 29
       },
       "quote": {
         "symbol": "RTX",
-        "price": 198.48,
-        "change_pct": 1.1672,
-        "change_abs": 2.29,
-        "high_today": 198.9,
-        "low_today": 196.29,
-        "prev_close": 196.19,
+        "price": 199.02,
+        "change_pct": 0.2721,
+        "change_abs": 0.54,
+        "high_today": 199.25,
+        "low_today": 197.2,
+        "prev_close": 198.48,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 31.874,
+        "pe_ttm": 31.9607,
         "pb": 3.7688,
-        "ps": 2.7903,
+        "ps": 2.7979,
         "eps_ttm": null,
         "revenue_growth": 11.63,
         "gross_margin": 21.1,
@@ -1981,7 +1975,7 @@
         "roe": 12.58,
         "debt_equity": 0.5809,
         "current_ratio": 1.0263,
-        "beta": 0.29083586
+        "beta": 0.28589377
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -1998,7 +1992,7 @@
         "name": "RTX Corporation",
         "sector": "Aerospace & Defense",
         "industry": "Aerospace & Defense",
-        "market_cap": 267836.9640459815,
+        "market_cap": 268565.65282926214,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -2007,11 +2001,10 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "RTX Unit Pratt & Whitney Wins $2.5 Billion Navy Contract [Yahoo]",
-        "National Presto (NPK) Stock Is Up 4.9% Today Without Company News [Yahoo]",
-        "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight – A Look At This Week’s Contracts [Yahoo]",
-        "Can L3Harris' Australian Defense Award Expand Its All-Domain Reach? [Yahoo]",
-        "RTX (RTX) Lands Next Generation Nuclear Cruise Missile Work For The Navy [Yahoo]"
+        "Global Defensive Electronic Countermeasure Market Size and Forecast, 2026-2035 Featuring Profiles of Northrop Grumman, BAE Systems, Raytheon Technologies, L3Harris Technologies, Thales, Lockheed Martin, Chemring Group [Yahoo]",
+        "Can Boeing's Growing Defense Business Support Its Turnaround? [Yahoo]",
+        "Raytheon Taps Anduril For Nuclear Missile Work As AI-Era Startups Challenge Defense Primes [Benzinga]",
+        "Honeywell Aerospace: Healthy Backlog, Easing Supply Constraints And An Attractive Valuation [SeekingAlpha]"
       ],
       "score": 35
     },
@@ -2026,25 +2019,25 @@
         ],
         "avg_weight_pct": 2.58,
         "direction": "long",
-        "avg_profit_pct": -20.37,
+        "avg_profit_pct": -19.56,
         "conviction": 29
       },
       "quote": {
         "symbol": "NFLX",
-        "price": 60.93,
-        "change_pct": 2.5585,
-        "change_abs": 1.52,
-        "high_today": 61.12,
-        "low_today": 59.98,
-        "prev_close": 59.41,
+        "price": 61.58,
+        "change_pct": 1.0668,
+        "change_abs": 0.65,
+        "high_today": 61.84,
+        "low_today": 59.865,
+        "prev_close": 60.93,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 16.9045,
+        "pe_ttm": 16.9032,
         "pb": 16.0972,
-        "ps": 5.0191,
+        "ps": 5.0187,
         "eps_ttm": null,
         "revenue_growth": 14.65,
         "gross_margin": 50.68,
@@ -2052,7 +2045,7 @@
         "roe": 50.41,
         "debt_equity": 0.5434,
         "current_ratio": 1.1857,
-        "beta": 1.6340706
+        "beta": 1.6398374
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -2069,7 +2062,7 @@
         "name": "Netflix, Inc.",
         "sector": "Media",
         "industry": "Media",
-        "market_cap": 250198.4530102315,
+        "market_cap": 252867.56693008204,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -2078,11 +2071,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Netflix (NFLX) Beats Stock Market Upswing: What Investors Need to Know [Yahoo]",
-        "The Best 3 Stocks to Buy in December to Hold Into 2027 [Yahoo]",
-        "Is Netflix Stock Underperforming the Nasdaq? [Yahoo]",
-        "NFL games spread over different services unlikely to impact viewing: Lightshed Partner's Greenfield [CNBC]",
-        "Here's What Would Prove Me Wrong About Netflix Stock [Yahoo]"
+        "NFLX Stock: Netflix Reportedly Recruits ‘Barbie’ And ‘Sinner’ Producers To Lead New Film Label [Yahoo]",
+        "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy? [Yahoo]",
+        "Netflix Nabs 2 Star Film Execs, Reports Say. Why It Needs Them Now More Than Ever. [Yahoo]",
+        "S&P 500 Most Active Stocks: Nov. 30, 2026 [ChartMill]",
+        "Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference [Yahoo]"
       ],
       "score": 35
     },
@@ -2097,25 +2090,25 @@
         ],
         "avg_weight_pct": 1.52,
         "direction": "long",
-        "avg_profit_pct": -4.04,
+        "avg_profit_pct": 1.93,
         "conviction": 29
       },
       "quote": {
         "symbol": "AVGO",
-        "price": 312.34,
-        "change_pct": 3.8157,
-        "change_abs": 11.48,
-        "high_today": 313.125,
-        "low_today": 304.75,
-        "prev_close": 300.86,
+        "price": 324.3,
+        "change_pct": 3.8292,
+        "change_abs": 11.96,
+        "high_today": 329.815,
+        "low_today": 318.8032,
+        "prev_close": 312.34,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 38.7641,
+        "pe_ttm": 41.0041,
         "pb": 21.061,
-        "ps": 16.647,
+        "ps": 17.6089,
         "eps_ttm": null,
         "revenue_growth": 48.69,
         "gross_margin": 68.82,
@@ -2123,7 +2116,7 @@
         "roe": 43.91,
         "debt_equity": 0.8013,
         "current_ratio": 1.7054,
-        "beta": 1.4858865
+        "beta": 1.4780998
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -2140,7 +2133,7 @@
         "name": "Broadcom Inc",
         "sector": "Semiconductors",
         "industry": "Semiconductors",
-        "market_cap": 1490995.485003502,
+        "market_cap": 1548088.152845037,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -2149,11 +2142,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip [Yahoo]",
-        "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains [Yahoo]",
-        "What Broadcom Stock's Google Chip Order Cut Means For Shareholders [Yahoo]",
-        "Broadcom Stocks Climb 2.19% as $1 Billion Anthropic Stake Turns Positive [Yahoo]",
-        "Skyworks (SWKS) Stock Is Up 6.5% Today Along With Chip Rally [Yahoo]"
+        "Asian shares trade mixed after technology stocks led gains on Wall Street [Yahoo]",
+        "Broadcom Stock Has Bounced About 11% off Its November Closing Low. Here's What I Think of It Now. [Yahoo]",
+        "Seagate (STX) Is Giving Investors Another Reason to Cheer [Yahoo]",
+        "Broadcom (AVGO) is Officially the #11 Stock Among Hedge Funds [Yahoo]",
+        "Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside [Yahoo]"
       ],
       "score": 35
     },
@@ -2168,30 +2161,30 @@
         ],
         "avg_weight_pct": 1.51,
         "direction": "long",
-        "avg_profit_pct": -25.19,
+        "avg_profit_pct": -24.89,
         "conviction": 29
       },
       "quote": {
         "symbol": "VALE",
-        "price": 10.27,
-        "change_pct": 4.6891,
-        "change_abs": 0.46,
-        "high_today": 10.555,
-        "low_today": 10.22,
-        "prev_close": 9.81,
+        "price": 10.33,
+        "change_pct": 0.5842,
+        "change_abs": 0.06,
+        "high_today": 10.38,
+        "low_today": 10.25,
+        "prev_close": 10.27,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 25.0364,
+        "pe_ttm": 118.6481,
         "pb": 1.6668,
-        "ps": 1.1905,
+        "ps": 1.2028,
         "eps_ttm": null,
-        "revenue_growth": 4.04,
-        "gross_margin": 34.92,
-        "net_margin": 4.75,
-        "roe": 5.25,
+        "revenue_growth": 1.18,
+        "gross_margin": 32.06,
+        "net_margin": 1.01,
+        "roe": 1.1400000000000001,
         "debt_equity": 0.5614,
         "current_ratio": 1.1526,
         "beta": 0.5316301
@@ -2220,81 +2213,7 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Beijing Calls in the 'National Team,' Silver Answers: 10 Metal Stocks To Watch Friday [Benzinga]",
-        "Shares of integrated oil and gas companies are trading lower amid energy price declines after Iran's foreign minister said that the government has agreed to an accelerated two-day timeline to reopen the Strait of Hormuz that could be enacted if the U.S. meets its demands. [Benzinga]",
-        "Vale: When Everyone Sells, I Start Looking (Upgrade) [SeekingAlpha]",
-        "Vale S.A. informs about Vale Day 2026 [Fintel]"
-      ],
-      "score": 35
-    },
-    {
-      "symbol": "NOW",
-      "watchlist_meta": {
-        "symbol": "NOW",
-        "investor_count": 2,
-        "investors": [
-          "Ouzo83",
-          "smudliczek"
-        ],
-        "avg_weight_pct": 1.5,
-        "direction": "long",
-        "avg_profit_pct": 5.36,
-        "conviction": 29
-      },
-      "quote": {
-        "symbol": "NOW",
-        "price": 92.8,
-        "change_pct": 0.6944,
-        "change_abs": 0.64,
-        "high_today": 94.57,
-        "low_today": 92.04,
-        "prev_close": 92.16,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 66.2021,
-        "pb": 12.2702,
-        "ps": 6.1993,
-        "eps_ttm": null,
-        "revenue_growth": 21.82,
-        "gross_margin": 73.08,
-        "net_margin": 9.36,
-        "roe": 11.49,
-        "debt_equity": 0.115,
-        "current_ratio": 1.0027,
-        "beta": 1.038543
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 16,
-        "buy": 31,
-        "hold": 3,
-        "sell": 2,
-        "strong_sell": 0,
-        "total": 52,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "ServiceNow, Inc.",
-        "sector": "Technology",
-        "industry": "Technology",
-        "market_cap": 96326.40382739584,
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Palantir Stock (PLTR) Has No Room for Error at This Valuation [Yahoo]",
-        "Baron Fund Reestablishes Position in ServiceNow (NOW) Following Attractive Valuation Pullback [Yahoo]",
-        "ServiceNow vs. Synopsys: Which Technology Stock Is a Better Buy for 2027? [Yahoo]",
-        "ServiceNow (NOW) Down 16% Since Last Earnings Report: Can It Rebound? [Yahoo]",
-        "10 Best Strong Buy Stocks to Buy and Hold For the Next 5 Years [Yahoo]"
+        "Skepticism Never Goes Out Of Style In Brazil [SeekingAlpha]"
       ],
       "score": 35
     },
@@ -2309,25 +2228,25 @@
         ],
         "avg_weight_pct": 1.5,
         "direction": "long",
-        "avg_profit_pct": -31.82,
+        "avg_profit_pct": -30.05,
         "conviction": 29
       },
       "quote": {
         "symbol": "BIDU",
-        "price": 63.49,
-        "change_pct": 0,
-        "change_abs": 0,
-        "high_today": 64.89,
-        "low_today": 63.2605,
+        "price": 64.54,
+        "change_pct": 1.6538,
+        "change_abs": 1.05,
+        "high_today": 65.1699,
+        "low_today": 63.64,
         "prev_close": 63.49,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 16.7957,
-        "pb": 1.145,
-        "ps": 1.0604,
+        "pe_ttm": 17.6085,
+        "pb": 1.1447,
+        "ps": 1.1117,
         "eps_ttm": null,
         "revenue_growth": -2.7,
         "gross_margin": 39.46,
@@ -2335,7 +2254,7 @@
         "roe": 2.97,
         "debt_equity": 0.3361,
         "current_ratio": 1.7604,
-        "beta": 0.64660347
+        "beta": 0.6338789
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -2352,7 +2271,7 @@
         "name": "Baidu, Inc.",
         "sector": "Media",
         "industry": "Media",
-        "market_cap": 20230.736174817,
+        "market_cap": 21214.849611137277,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "CNY"
       },
@@ -2361,11 +2280,8 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "'Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang' - Bloomberg Exclusive [Benzinga]",
-        "Reported Thursday, \"US Chip Curbs, Distillation Crackdown Threaten Chinese AI Model Development, Sources Say\" - Reuters Exclusive [Benzinga]",
-        "4 Stocks With Double-Digit Earnings Growth Trading Below 20x Forward P/E [Benzinga]",
-        "Reported Earlier, 'Nvidia Tells Partners to Pause Shipments to Southeast Asia; Washington closes loophole that helped Chinese companies tap in to computing power in region' - WSJ Exclusive [Benzinga]",
-        "Here is What to Know Beyond Why Baidu, Inc. (BIDU) is a Trending Stock [Yahoo]"
+        "Alphabet Short Interest Falls After October Peak [Benzinga]",
+        "Tesla's Cybercab Fleet Is Growing Fast, but Top Analyst Says More Driverless Cars Won't Guarantee More Paying Riders: ‘It’s Demand That Drives Revenues and Earnings’ [Benzinga]"
       ],
       "score": 35
     },
@@ -2380,25 +2296,25 @@
         ],
         "avg_weight_pct": 0.99,
         "direction": "long",
-        "avg_profit_pct": 37.15,
+        "avg_profit_pct": 35.14,
         "conviction": 29
       },
       "quote": {
         "symbol": "NOC",
-        "price": 561.47,
-        "change_pct": 1.022,
-        "change_abs": 5.68,
-        "high_today": 562.89,
-        "low_today": 556.31,
-        "prev_close": 555.79,
+        "price": 558.59,
+        "change_pct": -0.5129,
+        "change_abs": -2.88,
+        "high_today": 560.86,
+        "low_today": 555,
+        "prev_close": 561.47,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 17.4686,
+        "pe_ttm": 17.6471,
         "pb": 4.8807,
-        "ps": 1.8113,
+        "ps": 1.8298,
         "eps_ttm": null,
         "revenue_growth": 6.51,
         "gross_margin": 20.02,
@@ -2406,7 +2322,7 @@
         "roe": 25.7,
         "debt_equity": 0.9413,
         "current_ratio": 1.1012,
-        "beta": -0.15069088
+        "beta": -0.15811579
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -2423,7 +2339,7 @@
         "name": "Northrop Grumman Corp",
         "sector": "Aerospace & Defense",
         "industry": "Aerospace & Defense",
-        "market_cap": 79764.94247718697,
+        "market_cap": 79355.79577745686,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -2432,11 +2348,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Global Hypersonic Defense Market Report 2026: Trends and Forecast to 2030 | Capitalize on 17.9% CAGR as Lockheed Martin, RTX, Northrop Grumman, and Boeing Scale AI Defense [Yahoo]",
-        "Global Directed Energy Weapons Market Opportunities and Strategies to 2035 | Capitalize on $57.04 Billion Demand with Lockheed Martin, RTX, Northrop Grumman and Boeing [Yahoo]",
-        "GE vs. NOC: Which Aerospace & Defense Stock Should You Invest in Now? [Yahoo]",
-        "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight – A Look At This Week’s Contracts [Yahoo]",
-        "Can L3Harris' Australian Defense Award Expand Its All-Domain Reach? [Yahoo]"
+        "The spaceship SpaceX just launched wasn't its own [Yahoo]",
+        "Northrop Grumman Corporation Announces Leadership Changes and Retirement of Thomas H. Jones [Fintel]",
+        "Ben Davies Elected Corporate Vice President and President of Aeronautics Systems Sector; Tom Jones to Retire [Yahoo]",
+        "Global Defensive Electronic Countermeasure Market Size and Forecast, 2026-2035 Featuring Profiles of Northrop Grumman, BAE Systems, Raytheon Technologies, L3Harris Technologies, Thales, Lockheed Martin, Chemring Group [Yahoo]",
+        "SpaceX, Northrop Grumman Score Fresh Win With NASA [Yahoo]"
       ],
       "score": 35
     },
@@ -2451,24 +2367,24 @@
         ],
         "avg_weight_pct": 0.86,
         "direction": "long",
-        "avg_profit_pct": 1.32,
+        "avg_profit_pct": 0.5,
         "conviction": 29
       },
       "quote": {
         "symbol": "KSPI",
-        "price": 90.53,
-        "change_pct": 1.7648,
-        "change_abs": 1.57,
-        "high_today": 90.65,
-        "low_today": 88.51,
-        "prev_close": 88.96,
+        "price": 89.74,
+        "change_pct": -0.8726,
+        "change_abs": -0.79,
+        "high_today": 90.75,
+        "low_today": 89.415,
+        "prev_close": 90.53,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 7.1615,
-        "pb": 2.7952,
+        "pe_ttm": 7.1478,
+        "pb": 2.7899,
         "ps": null,
         "eps_ttm": null,
         "revenue_growth": null,
@@ -2477,7 +2393,7 @@
         "roe": 40.87,
         "debt_equity": 0.142,
         "current_ratio": null,
-        "beta": 1.084274
+        "beta": 1.0878776
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -2494,7 +2410,7 @@
         "name": "Kaspi.kz AO",
         "sector": "Financial Services",
         "industry": "Financial Services",
-        "market_cap": 16725.325237510344,
+        "market_cap": 16992.42828318734,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "KZT"
       },
@@ -2515,25 +2431,25 @@
         ],
         "avg_weight_pct": 6.85,
         "direction": "long",
-        "avg_profit_pct": -35.88,
+        "avg_profit_pct": -37.57,
         "conviction": 14
       },
       "quote": {
         "symbol": "KGX.DE",
-        "price": 31.04,
-        "change_pct": 2.44,
-        "change_abs": 0.74,
+        "price": 30.65999984741211,
+        "change_pct": -0.21,
+        "change_abs": -0.065,
         "high_today": null,
         "low_today": null,
-        "prev_close": 30.299999237060547,
+        "prev_close": 30.725000381469727,
         "high_52w": 70.44999694824219,
         "low_52w": 29.139999389648438,
         "source": "yfinance"
       },
       "fundamentals": {
-        "pe_ttm": 11.007092,
-        "pb": 0.62305546,
-        "ps": 0.3503041,
+        "pe_ttm": 10.87234,
+        "pb": 0.61542785,
+        "ps": 0.34601557,
         "eps_ttm": 2.82,
         "revenue_growth": 0.048,
         "gross_margin": 0.2628,
@@ -2549,15 +2465,15 @@
         "name": "KION GROUP AG",
         "sector": "Industrials",
         "industry": "Farm & Heavy Construction Machinery",
-        "market_cap": 4070113024,
+        "market_cap": 4020285440,
         "exchange": "GER",
         "currency": "EUR"
       },
       "valuation": {
         "fair_value": 56.4,
-        "margin_of_safety_pct": -45.0,
+        "margin_of_safety_pct": -45.6,
         "fair_pe_method": 56.4,
-        "discount_to_sector_pe": -45.0
+        "discount_to_sector_pe": -45.6
       },
       "news": [],
       "score": 35
@@ -2572,26 +2488,26 @@
         ],
         "avg_weight_pct": 6.6,
         "direction": "long",
-        "avg_profit_pct": -4.26,
+        "avg_profit_pct": -4.07,
         "conviction": 14
       },
       "quote": {
         "symbol": "DG.PA",
-        "price": 115.4,
-        "change_pct": 0.57,
-        "change_abs": 0.65,
+        "price": 115.9000015258789,
+        "change_pct": 0.26,
+        "change_abs": 0.3,
         "high_today": null,
         "low_today": null,
-        "prev_close": 114.75,
+        "prev_close": 115.5999984741211,
         "high_52w": 143.14999389648438,
         "low_52w": 104.25,
         "source": "yfinance"
       },
       "fundamentals": {
-        "pe_ttm": 12.807991,
-        "pb": 2.090504,
-        "ps": 0.8380474,
-        "eps_ttm": 9.01,
+        "pe_ttm": 12.820797,
+        "pb": 2.0995617,
+        "ps": 0.8416784,
+        "eps_ttm": 9.04,
         "revenue_growth": 0.023,
         "gross_margin": 0.17006999,
         "net_margin": 0.06713,
@@ -2606,15 +2522,15 @@
         "name": "Vinci SA",
         "sector": "Industrials",
         "industry": "Engineering & Construction",
-        "market_cap": 63481249792,
+        "market_cap": 63756296192,
         "exchange": "PAR",
         "currency": "EUR"
       },
       "valuation": {
-        "fair_value": 180.2,
-        "margin_of_safety_pct": -36.0,
-        "fair_pe_method": 180.2,
-        "discount_to_sector_pe": -36.0
+        "fair_value": 180.8,
+        "margin_of_safety_pct": -35.9,
+        "fair_pe_method": 180.8,
+        "discount_to_sector_pe": -35.9
       },
       "news": [],
       "score": 35
@@ -2629,26 +2545,26 @@
         ],
         "avg_weight_pct": 5.46,
         "direction": "long",
-        "avg_profit_pct": 7.71,
+        "avg_profit_pct": 5.96,
         "conviction": 14
       },
       "quote": {
         "symbol": "LEG.DE",
-        "price": 53.85,
-        "change_pct": 0.47,
-        "change_abs": 0.25,
+        "price": 53.150001525878906,
+        "change_pct": -0.19,
+        "change_abs": -0.1,
         "high_today": null,
         "low_today": null,
-        "prev_close": 53.599998474121094,
+        "prev_close": 53.25,
         "high_52w": 71.6500015258789,
         "low_52w": 44.29999923706055,
         "source": "yfinance"
       },
       "fundamentals": {
-        "pe_ttm": 6.105442,
-        "pb": 0.46344107,
-        "ps": 2.7976542,
-        "eps_ttm": 8.82,
+        "pe_ttm": 5.9585204,
+        "pb": 0.4574168,
+        "ps": 2.7612875,
+        "eps_ttm": 8.92,
         "revenue_growth": 0.006,
         "gross_margin": 0.46147,
         "net_margin": 0.47979,
@@ -2663,15 +2579,15 @@
         "name": "LEG Immobilien SE",
         "sector": "Real Estate",
         "industry": "Real Estate Services",
-        "market_cap": 4138290176,
+        "market_cap": 4084496384,
         "exchange": "GER",
         "currency": "EUR"
       },
       "valuation": {
-        "fair_value": 264.6,
-        "margin_of_safety_pct": -79.6,
-        "fair_pe_method": 264.6,
-        "discount_to_sector_pe": -79.6
+        "fair_value": 267.6,
+        "margin_of_safety_pct": -80.1,
+        "fair_pe_method": 267.6,
+        "discount_to_sector_pe": -80.1
       },
       "news": [],
       "score": 35
@@ -2688,25 +2604,25 @@
         ],
         "avg_weight_pct": 3.39,
         "direction": "long",
-        "avg_profit_pct": 275.09,
+        "avg_profit_pct": 262.05,
         "conviction": 43
       },
       "quote": {
         "symbol": "RHM.DE",
-        "price": 791.1,
-        "change_pct": 2.86,
-        "change_abs": 22.0,
+        "price": 769.0,
+        "change_pct": -0.7,
+        "change_abs": -5.4,
         "high_today": null,
         "low_today": null,
-        "prev_close": 769.0999755859375,
+        "prev_close": 774.4000244140625,
         "high_52w": 1966.0,
         "low_52w": 692.2999877929688,
         "source": "yfinance"
       },
       "fundamentals": {
-        "pe_ttm": 27.836031,
-        "pb": 6.911645,
-        "ps": 3.0128205,
+        "pe_ttm": 27.058409,
+        "pb": 6.718563,
+        "ps": 2.9286554,
         "eps_ttm": 28.42,
         "revenue_growth": 0.364,
         "gross_margin": 0.51983,
@@ -2722,489 +2638,74 @@
         "name": "Rheinmetall AG",
         "sector": "Industrials",
         "industry": "Aerospace & Defense",
-        "market_cap": 36919103488,
+        "market_cap": 35887742976,
         "exchange": "GER",
         "currency": "EUR"
       },
       "valuation": {
         "fair_value": 568.4,
-        "margin_of_safety_pct": 39.2,
+        "margin_of_safety_pct": 35.3,
         "fair_pe_method": 568.4,
-        "discount_to_sector_pe": 39.2
+        "discount_to_sector_pe": 35.3
       },
       "news": [],
       "score": 30
     },
     {
-      "symbol": "PDD",
+      "symbol": "B",
       "watchlist_meta": {
-        "symbol": "PDD",
-        "investor_count": 1,
-        "investors": [
-          "michalhla"
-        ],
-        "avg_weight_pct": 6.7,
-        "direction": "long",
-        "avg_profit_pct": -20.24,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "PDD",
-        "price": 88.43,
-        "change_pct": 1.1553,
-        "change_abs": 1.01,
-        "high_today": 91.385,
-        "low_today": 88.12,
-        "prev_close": 87.42,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 8.9717,
-        "pb": 2.5508,
-        "ps": 1.8366,
-        "eps_ttm": null,
-        "revenue_growth": 7.72,
-        "gross_margin": 56.68,
-        "net_margin": 20.47,
-        "roe": 20.97,
-        "debt_equity": 0,
-        "current_ratio": 2.4281,
-        "beta": -0.06464677
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 6,
-        "buy": 19,
-        "hold": 11,
-        "sell": 2,
-        "strong_sell": 0,
-        "total": 38,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "PDD Holdings Inc.",
-        "sector": "Retail",
-        "industry": "Retail",
-        "market_cap": 124433.316102,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "CNY"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Amazon Short Interest Rises As Bears Add To Bets [Benzinga]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "BCS",
-      "watchlist_meta": {
-        "symbol": "BCS",
-        "investor_count": 1,
-        "investors": [
-          "triangulacapital"
-        ],
-        "avg_weight_pct": 6.65,
-        "direction": "long",
-        "avg_profit_pct": -6.54,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "BCS",
-        "price": 21.6,
-        "change_pct": 2.176,
-        "change_abs": 0.46,
-        "high_today": 21.655,
-        "low_today": 21.52,
-        "prev_close": 21.14,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 4.46,
-        "pb": 0.8488,
-        "ps": null,
-        "eps_ttm": null,
-        "revenue_growth": null,
-        "gross_margin": null,
-        "net_margin": null,
-        "roe": 15.36,
-        "debt_equity": 6.6999,
-        "current_ratio": null,
-        "beta": 1.4790661
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 3,
-        "buy": 14,
-        "hold": 6,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 23,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "Barclays PLC",
-        "sector": "Banking",
-        "industry": "Banking",
-        "market_cap": 53247.618307,
-        "exchange": "LONDON STOCK EXCHANGE",
-        "currency": "GBP"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Royal Bank Scaling Through Inorganic Efforts: Will It Drive Growth? [Yahoo]",
-        "Barclays (LSE:BARC) Could Be 31% Undervalued As Metro Bank Bid Talk Builds [Yahoo]",
-        "Barclays’ Best Egg unit discloses breach of 792,000 records [Yahoo]",
-        "Barclays (LSE:BARC) Weighs A Move In A Formal Bank Sale Process [Yahoo]",
-        "Why Is URBN Stock Falling In Pre-Market? [Yahoo]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "NWG",
-      "watchlist_meta": {
-        "symbol": "NWG",
-        "investor_count": 1,
-        "investors": [
-          "triangulacapital"
-        ],
-        "avg_weight_pct": 5.94,
-        "direction": "long",
-        "avg_profit_pct": -0.38,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "NWG",
-        "price": 15.68,
-        "change_pct": 2.0169,
-        "change_abs": 0.31,
-        "high_today": 15.71,
-        "low_today": 15.605,
-        "prev_close": 15.37,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 7.4337,
-        "pb": 1.2258,
-        "ps": 1.1662,
-        "eps_ttm": null,
-        "revenue_growth": 75.09617,
-        "gross_margin": null,
-        "net_margin": 31.24277,
-        "roe": 14.45,
-        "debt_equity": 2.6461,
-        "current_ratio": null,
-        "beta": 1.4468954
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 7,
-        "buy": 16,
-        "hold": 5,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 28,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "NatWest Group PLC",
-        "sector": "Banking",
-        "industry": "Banking",
-        "market_cap": 46646.224118,
-        "exchange": "LONDON STOCK EXCHANGE",
-        "currency": "GBP"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "BoE to Ease Capital Requirements: A Boost for U.K. Banks? [Yahoo]",
-        "NatWest Group plc – Private Banking & Wealth Management Spotlight [Fintel]",
-        "NatWest Group (LSE:NWG) Declares Preference Dividends On An Undervalued View [Yahoo]",
-        "NatWest (LSE:NWG) Stock Looks Reasonable Given Its Earnings Power [Yahoo]",
-        "How Could NatWest Group (LSE:NWG) Change UK Investing With Targeted Support? [Yahoo]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "CRWD",
-      "watchlist_meta": {
-        "symbol": "CRWD",
-        "investor_count": 1,
-        "investors": [
-          "thomaspj"
-        ],
-        "avg_weight_pct": 5.51,
-        "direction": "long",
-        "avg_profit_pct": -17.32,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "CRWD",
-        "price": 217.2,
-        "change_pct": 3.7745,
-        "change_abs": 7.9,
-        "high_today": 217.61,
-        "low_today": 205.77,
-        "prev_close": 209.3,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 3829.0383,
-        "pb": 24.9828,
-        "ps": 41.4825,
-        "eps_ttm": null,
-        "revenue_growth": 24.3,
-        "gross_margin": 75.24,
-        "net_margin": 1.08,
-        "roe": 1.29,
-        "debt_equity": 0.1683,
-        "current_ratio": 1.7731,
-        "beta": 1.2583464
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 12,
-        "buy": 33,
-        "hold": 14,
-        "sell": 1,
-        "strong_sell": 1,
-        "total": 61,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "CrowdStrike Holdings, Inc.",
-        "sector": "Technology",
-        "industry": "Technology",
-        "market_cap": 223845.5755778729,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "5 Stocks That Should Double in 3 Years [Yahoo]",
-        "Investing.com’s stocks of the week [Yahoo]",
-        "CrowdStrike Stocks Climb 1.86% as $43.9 Billion Zscaler Deal Value Slips [Yahoo]",
-        "Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run? [Yahoo]",
-        "Stock Market Surges As Jensen Huang Returns As Nvidia CEO; Abercrombie Leads Retail Winners: Weekly Review [Yahoo]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "AZN",
-      "watchlist_meta": {
-        "symbol": "AZN",
-        "investor_count": 1,
-        "investors": [
-          "triangulacapital"
-        ],
-        "avg_weight_pct": 5.28,
-        "direction": "long",
-        "avg_profit_pct": 13.23,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "AZN",
-        "price": 183.69,
-        "change_pct": -0.2823,
-        "change_abs": -0.52,
-        "high_today": 183.94,
-        "low_today": 182.325,
-        "prev_close": 184.21,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 25.8657,
-        "pb": 5.7511,
-        "ps": 4.5733,
-        "eps_ttm": null,
-        "revenue_growth": 7.32,
-        "gross_margin": 81.68,
-        "net_margin": 17.68,
-        "roe": 22.28,
-        "debt_equity": 0.6087,
-        "current_ratio": 0.9381,
-        "beta": 1.2598678
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 12,
-        "buy": 16,
-        "hold": 6,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 34,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "AstraZeneca PLC",
-        "sector": "Pharmaceuticals",
-        "industry": "Pharmaceuticals",
-        "market_cap": 217283.582684,
-        "exchange": "LONDON STOCK EXCHANGE",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "AstraZeneca (LSE:AZN) Could Be 15% Undervalued After Fresh Drug Approval Wins [Yahoo]",
-        "Can Gilead's Trodelvy Growth and ADC Pipeline Drive Further Upside? [Yahoo]",
-        "What Led ABBV's Oncology Franchise to Return to Growth in Q3? [Yahoo]",
-        "Sector Update: Healthcare Stocks Edge Higher Pre-Bell Friday [Yahoo]",
-        "Wall Street Sees Upside in AstraZeneca PLC (AZN) as Shares Retreat [Yahoo]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "TM",
-      "watchlist_meta": {
-        "symbol": "TM",
-        "investor_count": 1,
-        "investors": [
-          "Ctalbot44"
-        ],
-        "avg_weight_pct": 4.62,
-        "direction": "long",
-        "avg_profit_pct": 9.66,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "TM",
-        "price": 215.01,
-        "change_pct": -0.3615,
-        "change_abs": -0.78,
-        "high_today": 215.125,
-        "low_today": 212.86,
-        "prev_close": 215.79,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 9.276,
-        "pb": 1.2432,
-        "ps": 0.7543,
-        "eps_ttm": null,
-        "revenue_growth": 7.35,
-        "gross_margin": 16.92,
-        "net_margin": 8.13,
-        "roe": 11.219999999999999,
-        "debt_equity": 1.0823,
-        "current_ratio": 1.2743,
-        "beta": 0.40613103
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 7,
-        "buy": 13,
-        "hold": 5,
-        "sell": 1,
-        "strong_sell": 0,
-        "total": 26,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "Toyota Motor Corp",
-        "sector": "Automobiles",
-        "industry": "Automobiles",
-        "market_cap": 39989873.365234,
-        "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
-        "currency": "JPY"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Toyota Motor Corporation Reports Unaudited Condensed Consolidated Financial Statements for the First Half Ended September 30, 2026 [Fintel]",
-        "Honda Motor (TSE:7267) Recalls 810,592 US Vehicles And Unveils Avancier Hybrid SUV [Yahoo]",
-        "Six Japanese automakers plan over Bt134bn investment in Thailand by 2030 [Yahoo]",
-        "Practicality Takes the Wheel: New Zealand Drivers Shift Toward SUVs, Hybrids and Hard-Working Utes [Yahoo]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "CEG",
-      "watchlist_meta": {
-        "symbol": "CEG",
+        "symbol": "B",
         "investor_count": 1,
         "investors": [
           "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 4.58,
+        "avg_weight_pct": 3.09,
         "direction": "long",
-        "avg_profit_pct": -22.76,
+        "avg_profit_pct": 74.84,
         "conviction": 14
       },
       "quote": {
-        "symbol": "CEG",
-        "price": 238.1,
-        "change_pct": 1.1986,
-        "change_abs": 2.82,
-        "high_today": 242.16,
-        "low_today": 232.66,
-        "prev_close": 235.28,
+        "symbol": "B",
+        "price": 35.71,
+        "change_pct": -2.2715,
+        "change_abs": -0.83,
+        "high_today": 36.25,
+        "low_today": 35.685,
+        "prev_close": 36.54,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 19.1574,
-        "pb": 7.5996,
-        "ps": 2.4443,
+        "pe_ttm": 9.0632,
+        "pb": 2.6964,
+        "ps": 2.7475,
         "eps_ttm": null,
-        "revenue_growth": 37.88,
-        "gross_margin": 46.36,
-        "net_margin": 12.76,
-        "roe": 15.509999999999998,
-        "debt_equity": 0.6194,
-        "current_ratio": 1.5256,
-        "beta": 1.1754227
+        "revenue_growth": 47.77,
+        "gross_margin": 55.18,
+        "net_margin": 30.32,
+        "roe": 24.060000000000002,
+        "debt_equity": 0.1962,
+        "current_ratio": 2.9216,
+        "beta": 2.628824
       },
       "analyst": {
         "consensus": "Strong Buy",
         "strong_buy": 6,
-        "buy": 19,
-        "hold": 4,
+        "buy": 9,
+        "hold": 5,
         "sell": 0,
         "strong_sell": 0,
-        "total": 29,
+        "total": 20,
         "period": "2026-11-01"
       },
       "price_target": {},
       "profile": {
-        "name": "Constellation Energy Corp",
-        "sector": "Utilities",
-        "industry": "Utilities",
-        "market_cap": 83717.98103263175,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "name": "Barrick Mining Corp",
+        "sector": "Metals & Mining",
+        "industry": "Metals & Mining",
+        "market_cap": 84656.326503,
+        "exchange": "TORONTO STOCK EXCHANGE",
         "currency": "USD"
       },
       "valuation": {
@@ -3212,83 +2713,13 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Is Constellation Energy (CEG) Below Fair Value After Its $5b Asset Sale? [Yahoo]",
-        "3 Stocks With Rising Earnings Estimates to Buy Before 2027 [Yahoo]",
-        "Top Stock Reports for Alphabet, Meta & Bank of America [Yahoo]",
-        "The Nuclear Stock AI Investors Loved Is Down 33% This Year. Is Constellation Energy a Buy Now? [Yahoo]",
-        "Constellation Energy Corporation (CEG) Is a Trending Stock: Facts to Know Before Betting on It [Yahoo]"
+        "Gold's Brutal Three-Month Slide Faces Major Turning Point [Yahoo]",
+        "3 Market Predictions For December [SeekingAlpha]",
+        "Gold's Tough Run in 2026: 4 Stocks With Long-Term Promise [Yahoo]",
+        "Newmont: Financial Improvement Continues, As Management's Upside Strategy Is Increasingly Credible [SeekingAlpha]",
+        "Lundin Gold Heads 3 Top Gold Stocks To Watch [Yahoo]"
       ],
-      "score": 25
-    },
-    {
-      "symbol": "SKHY",
-      "watchlist_meta": {
-        "symbol": "SKHY",
-        "investor_count": 1,
-        "investors": [
-          "JeppeKirkBonde"
-        ],
-        "avg_weight_pct": 4.51,
-        "direction": "long",
-        "avg_profit_pct": -27.18,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "SKHY",
-        "price": 119.5,
-        "change_pct": 7.522,
-        "change_abs": 8.36,
-        "high_today": 119.96,
-        "low_today": 112.68,
-        "prev_close": 111.14,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 3.9308,
-        "pb": 3.7297,
-        "ps": 2.7569,
-        "eps_ttm": null,
-        "revenue_growth": 220.31,
-        "gross_margin": 81.64,
-        "net_margin": 70.14,
-        "roe": 88.31,
-        "debt_equity": 0.2054,
-        "current_ratio": 1.8582,
-        "beta": 1.7127192
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 17,
-        "buy": 29,
-        "hold": 2,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 48,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "SK Hynix Inc",
-        "sector": "Semiconductors",
-        "industry": "Semiconductors",
-        "market_cap": 742546369.995117,
-        "exchange": "KOREA EXCHANGE (STOCK MARKET)",
-        "currency": "KRW"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "SK hynix Stocks Jump 5.41% as 100 Trillion Won Payout Plan Sinks In [Yahoo]",
-        "Samsung Electronics Stocks Jump 4.55% as Seoul Rallies on Stabilization Hopes [Yahoo]",
-        "Micron Faces New AI Memory Threat as Huawei Develops HBM Chip [Yahoo]",
-        "This Beaten-Down AI Stock Looks Dirt Cheap at 4 Times Earnings With 130% Upside [Yahoo]",
-        "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade [Yahoo]"
-      ],
-      "score": 25
+      "score": 30
     },
     {
       "symbol": "SAP",
@@ -3298,27 +2729,27 @@
         "investors": [
           "thomaspj"
         ],
-        "avg_weight_pct": 4.39,
+        "avg_weight_pct": 2.31,
         "direction": "long",
-        "avg_profit_pct": -9.44,
+        "avg_profit_pct": -12.57,
         "conviction": 14
       },
       "quote": {
         "symbol": "SAP",
-        "price": 213.65,
-        "change_pct": 2.0442,
-        "change_abs": 4.28,
-        "high_today": 214.25,
-        "low_today": 211.44,
-        "prev_close": 209.37,
+        "price": 207.14,
+        "change_pct": -3.047,
+        "change_abs": -6.51,
+        "high_today": 211.36,
+        "low_today": 207,
+        "prev_close": 213.65,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 28.1928,
+        "pe_ttm": 28.4106,
         "pb": 5.4541,
-        "ps": 5.7551,
+        "ps": 5.7996,
         "eps_ttm": null,
         "revenue_growth": 7.92,
         "gross_margin": 73.56,
@@ -3326,7 +2757,7 @@
         "roe": 17.849999999999998,
         "debt_equity": 0.1677,
         "current_ratio": 1.1631,
-        "beta": 1.1541458
+        "beta": 1.1838663
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -3343,7 +2774,7 @@
         "name": "SAP SE",
         "sector": "Technology",
         "industry": "Technology",
-        "market_cap": 226669.895774,
+        "market_cap": 228421.234214,
         "exchange": "XETRA",
         "currency": "EUR"
       },
@@ -3352,287 +2783,81 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "SAP Stock Puts AI Software Leaders On Watch [Yahoo]",
-        "SAP Stocks Climb 2.06% Despite Confirmed Cybersecurity Incident [Yahoo]",
-        "SAP (XTRA:SAP) Is Planning To Cut 10,000 Jobs [Yahoo]",
-        "SAP Weighs 10,000 Job Cuts as AI Restructuring Accelerates [Yahoo]",
-        "Nvidia Pares Gains on Blackwell Report; Altria Lower | Stock Movers [Yahoo]"
+        "Cloud Momentum and Easing AI Disruption Concerns Drive SAP SE’s (SAP) Recovery [Yahoo]",
+        "Cyber Monday and the fight inside the White House over Nvidia [Yahoo]",
+        "SAP's Cloud Revenues Rise 25% in Q3: Can the Momentum Continue? [Yahoo]",
+        "Over 42% of US College Graduates Underemployed? Bernie Sanders Says AI is 'Making a Bad Situation Worse' Amid Rising Student Debt [Benzinga]",
+        "SAP Mulls Cutting 10,000 Jobs as AI Reshapes Workforce; Software Giant Also Investigates Suspicious Cyber Activity: Report [Benzinga]"
       ],
-      "score": 25
+      "score": 30
     },
     {
-      "symbol": "GE",
+      "symbol": "RACE",
       "watchlist_meta": {
-        "symbol": "GE",
+        "symbol": "RACE",
         "investor_count": 1,
         "investors": [
           "Ctalbot44"
         ],
-        "avg_weight_pct": 4.11,
+        "avg_weight_pct": 2.01,
         "direction": "long",
-        "avg_profit_pct": 9.49,
+        "avg_profit_pct": 20.32,
         "conviction": 14
       },
       "quote": {
-        "symbol": "GE",
-        "price": 323.94,
-        "change_pct": 2.1957,
-        "change_abs": 6.96,
-        "high_today": 324.54,
-        "low_today": 319.384,
-        "prev_close": 316.98,
+        "symbol": "RACE",
+        "price": 402.31,
+        "change_pct": -2.8495,
+        "change_abs": -11.8,
+        "high_today": 405.5,
+        "low_today": 399.83,
+        "prev_close": 414.11,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 35.9908,
-        "pb": 17.3965,
-        "ps": 6.2302,
+        "pe_ttm": 40.0369,
+        "pb": 15.8188,
+        "ps": 8.9082,
         "eps_ttm": null,
-        "revenue_growth": 19.63,
-        "gross_margin": 33.47,
-        "net_margin": 17.31,
-        "roe": 50.629999999999995,
-        "debt_equity": 1.0973,
-        "current_ratio": 1.0415,
-        "beta": 1.4169451
+        "revenue_growth": 5.68,
+        "gross_margin": 51.62,
+        "net_margin": 22.25,
+        "roe": 42.53,
+        "debt_equity": 0.7382,
+        "current_ratio": 1.5246,
+        "beta": 0.67480564
       },
       "analyst": {
         "consensus": "Strong Buy",
-        "strong_buy": 9,
-        "buy": 18,
-        "hold": 4,
-        "sell": 1,
-        "strong_sell": 0,
-        "total": 32,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "General Electric Company",
-        "sector": "Aerospace & Defense",
-        "industry": "Aerospace & Defense",
-        "market_cap": 334744.03538911295,
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "National Presto (NPK) Stock Is Up 4.9% Today Without Company News [Yahoo]",
-        "GE vs. NOC: Which Aerospace & Defense Stock Should You Invest in Now? [Yahoo]",
-        "Which Dates Could Move GE Vernova Stock The Most? [Yahoo]",
-        "Billionaire Chris Hohn’s TCI Has 30% of Its $49.6 Billion Stock Portfolio in GE Aerospace [Yahoo]",
-        "Billionaire Nelson Peltz’s Trian Has Nearly Half of Its $2.6 Billion Stock Portfolio in GE Aerospace [Yahoo]"
-      ],
-      "score": 25
-    }
-  ],
-  "alerts_today": [
-    {
-      "symbol": "NIO",
-      "watchlist_meta": {
-        "symbol": "NIO",
-        "investor_count": 3,
-        "investors": [
-          "smudliczek",
-          "Ctalbot44",
-          "michalhla"
-        ],
-        "avg_weight_pct": 2.69,
-        "direction": "long",
-        "avg_profit_pct": -41.45,
-        "conviction": 43
-      },
-      "quote": {
-        "symbol": "NIO",
-        "price": 2.85,
-        "change_pct": 5.948,
-        "change_abs": 0.16,
-        "high_today": 2.9,
-        "low_today": 2.82,
-        "prev_close": 2.69,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": null,
-        "pb": 17.7505,
-        "ps": 0.3737,
-        "eps_ttm": null,
-        "revenue_growth": 64.38,
-        "gross_margin": 17.41,
-        "net_margin": -4.17,
-        "roe": -117.19,
-        "debt_equity": 4.5697,
-        "current_ratio": 0.9752,
-        "beta": 0.988558
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 6,
+        "strong_buy": 5,
         "buy": 14,
-        "hold": 8,
-        "sell": 1,
-        "strong_sell": 0,
-        "total": 29,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "NIO Inc.",
-        "sector": "Automobiles",
-        "industry": "Automobiles",
-        "market_cap": 6407.89273401972,
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "currency": "CNY"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "NIO And 2 Other Top EV Stocks [Yahoo]",
-        "Asian Equities Traded in the US as American Depositary Receipts Rise Sharply in Friday Trading [Yahoo]",
-        "Investors Heavily Search NIO Inc. (NIO): Here is What You Need to Know [Yahoo]",
-        "NIO Pre-Q3 Earnings Analysis: Buy, Hold or Sell the Stock Now? [Yahoo]",
-        "Beijing Calls in the 'National Team,' Silver Answers: 10 Metal Stocks To Watch Friday [Benzinga]"
-      ],
-      "score": 45
-    },
-    {
-      "symbol": "MU",
-      "watchlist_meta": {
-        "symbol": "MU",
-        "investor_count": 3,
-        "investors": [
-          "Ouzo83",
-          "smudliczek",
-          "JeppeKirkBonde"
-        ],
-        "avg_weight_pct": 1.93,
-        "direction": "long",
-        "avg_profit_pct": 231.71,
-        "conviction": 43
-      },
-      "quote": {
-        "symbol": "MU",
-        "price": 646.95,
-        "change_pct": 7.6008,
-        "change_abs": 45.7,
-        "high_today": 654.44,
-        "low_today": 607.2704,
-        "prev_close": 601.25,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 9.5895,
-        "pb": 7.8202,
-        "ps": 6.1177,
-        "eps_ttm": null,
-        "revenue_growth": 256.33,
-        "gross_margin": 80.72,
-        "net_margin": 63.8,
-        "roe": 91.77,
-        "debt_equity": 0.0374,
-        "current_ratio": 3.3138,
-        "beta": 2.538588
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 18,
-        "buy": 35,
-        "hold": 4,
+        "hold": 6,
         "sell": 0,
         "strong_sell": 0,
-        "total": 57,
+        "total": 25,
         "period": "2026-11-01"
       },
       "price_target": {},
       "profile": {
-        "name": "Micron Technology, Inc.",
-        "sector": "Semiconductors",
-        "industry": "Semiconductors",
-        "market_cap": 828700.462317067,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "USD"
+        "name": "Ferrari NV",
+        "sector": "Automobiles",
+        "industry": "Automobiles",
+        "market_cap": 65504.96,
+        "exchange": "AIM ITALIA - MERCATO ALTERNATIVO DEL CAPITALE",
+        "currency": "EUR"
       },
       "valuation": {
         "fair_value": null,
         "margin_of_safety_pct": null
       },
       "news": [
-        "A 60-Year-Old Who Bought 1,000 Micron Shares at $192 Just Watched Jim Cramer’s Investing Club Call It ‘Comically Cheap.’ Here’s What’s Left of His $1 Million Gain [Yahoo]",
-        "Micron Stocks Climb 4.29% as Chip Rebound Meets Tight 2027 Memory Supply [Yahoo]",
-        "Jim Cramer Is Still Bullish On These 5 Tech Stocks Despite AI Bear Market [Yahoo]",
-        "Micron CEO Expects Memory Shortages to Worsen in 2028, but TrendForce Sees Prices Falling [Yahoo]",
-        "SanDisk Stocks Jump 12.85% After Kioxia and Nvidia Stretch GPU Memory With SSDs [Yahoo]"
+        "Ferrari N.V. Purchases 29,453 Common Shares Under Euro 250 Million Buyback Program [Fintel]",
+        "FERRARI N.V.: PERIODIC REPORT ON THE BUYBACK PROGRAM [Yahoo]",
+        "UBS names top luxury stocks for 2027 as Richemont, Watches of Switzerland lead [Yahoo]"
       ],
-      "score": 45
-    },
-    {
-      "symbol": "3750.HK",
-      "watchlist_meta": {
-        "symbol": "3750.HK",
-        "investor_count": 2,
-        "investors": [
-          "Ouzo83",
-          "smudliczek"
-        ],
-        "avg_weight_pct": 3.79,
-        "direction": "long",
-        "avg_profit_pct": -13.65,
-        "conviction": 29
-      },
-      "quote": {
-        "symbol": "3750.HK",
-        "price": 314.20001220703125,
-        "change_pct": 5.79,
-        "change_abs": 17.2,
-        "high_today": null,
-        "low_today": null,
-        "prev_close": 297.0,
-        "high_52w": 794.5,
-        "low_52w": 292.20001220703125,
-        "source": "yfinance"
-      },
-      "fundamentals": {
-        "pe_ttm": 14.393038,
-        "pb": 3.1779444,
-        "ps": 2.4947898,
-        "eps_ttm": 21.83,
-        "revenue_growth": 0.586,
-        "gross_margin": 0.23159,
-        "net_margin": 0.15048,
-        "roe": 0.24405001,
-        "debt_equity": 44.877,
-        "current_ratio": 1.568,
-        "beta": 0.576
-      },
-      "analyst": {},
-      "price_target": {},
-      "profile": {
-        "name": "Contemporary Amperex Technology Co., Limited",
-        "sector": "Industrials",
-        "industry": "Electrical Equipment & Parts",
-        "market_cap": 1453881950208,
-        "exchange": "HKG",
-        "currency": "HKD"
-      },
-      "valuation": {
-        "fair_value": 436.6,
-        "margin_of_safety_pct": -28.0,
-        "fair_pe_method": 436.6,
-        "discount_to_sector_pe": -28.0
-      },
-      "news": [],
-      "score": 38
+      "score": 30
     },
     {
       "symbol": "VRTX",
@@ -3642,27 +2867,27 @@
         "investors": [
           "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 1.81,
+        "avg_weight_pct": 1.8,
         "direction": "long",
-        "avg_profit_pct": 91.8,
+        "avg_profit_pct": 85.81,
         "conviction": 14
       },
       "quote": {
         "symbol": "VRTX",
-        "price": 534.57,
-        "change_pct": -5.2382,
-        "change_abs": -29.55,
-        "high_today": 535.455,
-        "low_today": 502.9006,
-        "prev_close": 564.12,
+        "price": 517.73,
+        "change_pct": -3.1502,
+        "change_abs": -16.84,
+        "high_today": 536.27,
+        "low_today": 516.445,
+        "prev_close": 534.57,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 34.5751,
+        "pe_ttm": 32.4122,
         "pb": 6.1624,
-        "ps": 10.6139,
+        "ps": 9.9499,
         "eps_ttm": null,
         "revenue_growth": 10.48,
         "gross_margin": 85.57,
@@ -3670,7 +2895,7 @@
         "roe": 20.080000000000002,
         "debt_equity": 0.006,
         "current_ratio": 2.9009,
-        "beta": 0.22866987
+        "beta": 0.25051218
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -3696,13 +2921,708 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Review Delay May Give Vera Therapeutics Stock More Time To Build TRUTAKNA Share [Yahoo]",
-        "Vertex Stocks Fall 7.06% as FDA Pushes Kidney Drug Decision to 2027 [Yahoo]",
-        "Here's Why Vera Therapeutics Stock Surged Today (Hint: It's Not Great News For Vertex Shareholders) [Yahoo]",
-        "Vertex shares drop after FDA delays kidney drug decision [Yahoo]",
-        "Citi Says Vertex’s Povetacicept Delay Is ‘Not Thesis Changing,’ Maintains Its ‘Buy’ Rating [Yahoo]"
+        "Top Analyst Reports for Tesla, GE Vernova & Vertex [Yahoo]",
+        "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’ [Yahoo]",
+        "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal [Yahoo]",
+        "What Is The Biggest Threat To Vertex Stock? [Yahoo]",
+        "Vertex Pharmaceuticals Up 22% in 6 Months: How to Play the Stock? [Yahoo]"
       ],
-      "score": 37
+      "score": 30
+    },
+    {
+      "symbol": "EEFT",
+      "watchlist_meta": {
+        "symbol": "EEFT",
+        "investor_count": 1,
+        "investors": [
+          "smudliczek"
+        ],
+        "avg_weight_pct": 1.72,
+        "direction": "long",
+        "avg_profit_pct": -9.77,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "EEFT",
+        "price": 69.42,
+        "change_pct": -3.2609,
+        "change_abs": -2.34,
+        "high_today": 70.905,
+        "low_today": 69.06,
+        "prev_close": 71.76,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 9.1621,
+        "pb": 2.4474,
+        "ps": 0.5844,
+        "eps_ttm": null,
+        "revenue_growth": 4.95,
+        "gross_margin": 41.25,
+        "net_margin": 6.38,
+        "roe": 22.25,
+        "debt_equity": 1.5463,
+        "current_ratio": 1.1078,
+        "beta": 0.8067449
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 4,
+        "buy": 7,
+        "hold": 5,
+        "sell": 0,
+        "strong_sell": 1,
+        "total": 17,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "Euronet Worldwide Inc",
+        "sector": "Financial Services",
+        "industry": "Financial Services",
+        "market_cap": 2550.334486010869,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Euronet and Upgrade Partner to Launch Revolving Credit Programs [Yahoo]"
+      ],
+      "score": 30
+    },
+    {
+      "symbol": "BLBD",
+      "watchlist_meta": {
+        "symbol": "BLBD",
+        "investor_count": 1,
+        "investors": [
+          "smudliczek"
+        ],
+        "avg_weight_pct": 1.3,
+        "direction": "long",
+        "avg_profit_pct": 11.18,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "BLBD",
+        "price": 55.83,
+        "change_pct": -2.0183,
+        "change_abs": -1.15,
+        "high_today": 56.91,
+        "low_today": 54.8,
+        "prev_close": 56.98,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 6.1635,
+        "pb": 7.1395,
+        "ps": 1.0773,
+        "eps_ttm": null,
+        "revenue_growth": 13.46,
+        "gross_margin": 20.57,
+        "net_margin": 17.48,
+        "roe": 76.19,
+        "debt_equity": 0.3536,
+        "current_ratio": 1.7383,
+        "beta": 1.5700781
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 5,
+        "buy": 9,
+        "hold": 1,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 15,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "Blue Bird Corporation",
+        "sector": "Machinery",
+        "industry": "Machinery",
+        "market_cap": 1750.1065167667603,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Blue Bird: The Ride Isn't Over Yet [SeekingAlpha]",
+        "Blue Bird (BLBD) Stock Still Looks Undervalued After Its 207% Run [Yahoo]"
+      ],
+      "score": 30
+    },
+    {
+      "symbol": "PDD",
+      "watchlist_meta": {
+        "symbol": "PDD",
+        "investor_count": 1,
+        "investors": [
+          "michalhla"
+        ],
+        "avg_weight_pct": 6.7,
+        "direction": "long",
+        "avg_profit_pct": -20.46,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "PDD",
+        "price": 88.16,
+        "change_pct": -0.3053,
+        "change_abs": -0.27,
+        "high_today": 88.57,
+        "low_today": 87.14,
+        "prev_close": 88.43,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 9.0732,
+        "pb": 2.5502,
+        "ps": 1.8573,
+        "eps_ttm": null,
+        "revenue_growth": 7.72,
+        "gross_margin": 56.68,
+        "net_margin": 20.47,
+        "roe": 20.97,
+        "debt_equity": 0,
+        "current_ratio": 2.4281,
+        "beta": -0.05823537
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 6,
+        "buy": 19,
+        "hold": 11,
+        "sell": 2,
+        "strong_sell": 0,
+        "total": 38,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "PDD Holdings Inc.",
+        "sector": "Retail",
+        "industry": "Retail",
+        "market_cap": 125870.949569,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "CNY"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [],
+      "score": 25
+    },
+    {
+      "symbol": "BCS",
+      "watchlist_meta": {
+        "symbol": "BCS",
+        "investor_count": 1,
+        "investors": [
+          "triangulacapital"
+        ],
+        "avg_weight_pct": 6.65,
+        "direction": "long",
+        "avg_profit_pct": -7.15,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "BCS",
+        "price": 21.45,
+        "change_pct": -0.6944,
+        "change_abs": -0.15,
+        "high_today": 21.6,
+        "low_today": 21.35,
+        "prev_close": 21.6,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 4.5661,
+        "pb": 0.8488,
+        "ps": null,
+        "eps_ttm": null,
+        "revenue_growth": null,
+        "gross_margin": null,
+        "net_margin": null,
+        "roe": 15.36,
+        "debt_equity": 6.6999,
+        "current_ratio": null,
+        "beta": 1.4576722
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 3,
+        "buy": 14,
+        "hold": 6,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 23,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "Barclays PLC",
+        "sector": "Banking",
+        "industry": "Banking",
+        "market_cap": 54514.15562,
+        "exchange": "LONDON STOCK EXCHANGE",
+        "currency": "GBP"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "AST SpaceMobile Gets an Upgrade With a Catch [Yahoo]",
+        "Palantir Stock Has 40% Upside Potential, According to Wall Street [Yahoo]",
+        "AST SpaceMobile Soars 9% on Barclays Upgrade as Spectrum Value Becomes “An Increasing Element” [Yahoo]",
+        "HSBC's India Restructuring Gains Pace Amid Cost-Cutting Push [Yahoo]",
+        "Japan’s Low Orbit Program Could Offset Some Of AST SpaceMobile’s Revenue Shortfall, Says Barclays, But Halves ASTS Stock’s Price Target [Yahoo]"
+      ],
+      "score": 25
+    },
+    {
+      "symbol": "NWG",
+      "watchlist_meta": {
+        "symbol": "NWG",
+        "investor_count": 1,
+        "investors": [
+          "triangulacapital"
+        ],
+        "avg_weight_pct": 5.94,
+        "direction": "long",
+        "avg_profit_pct": -1.27,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "NWG",
+        "price": 15.54,
+        "change_pct": -0.8929,
+        "change_abs": -0.14,
+        "high_today": 15.6,
+        "low_today": 15.465,
+        "prev_close": 15.68,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 7.5443,
+        "pb": 1.2258,
+        "ps": 1.1662,
+        "eps_ttm": null,
+        "revenue_growth": 75.09617,
+        "gross_margin": null,
+        "net_margin": 31.24277,
+        "roe": 14.45,
+        "debt_equity": 2.6461,
+        "current_ratio": null,
+        "beta": 1.4418023
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 7,
+        "buy": 16,
+        "hold": 5,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 28,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "NatWest Group PLC",
+        "sector": "Banking",
+        "industry": "Banking",
+        "market_cap": 47340.550781,
+        "exchange": "LONDON STOCK EXCHANGE",
+        "currency": "GBP"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "NatWest Group plc Notifies Total Voting Rights and Capital as at 30 November 2026 [Fintel]",
+        "Sector Update: Financial Stocks Lean Lower Pre-Bell Monday [Yahoo]",
+        "NatWest Group appoints Luisa Gomez-Bravo as Chief Financial Officer to succeed Katie Murray in Q1 2027 [Fintel]",
+        "NatWest names ex-BBVA finance chief Gomez-Bravo as CFO to succeed Murray [Yahoo]",
+        "Reported Earlier, NatWest Group Appoints Luisa Gomez-Bravo As CFO, Effective Q1 2027, Succeeding Katie Murray [Benzinga]"
+      ],
+      "score": 25
+    },
+    {
+      "symbol": "CRWD",
+      "watchlist_meta": {
+        "symbol": "CRWD",
+        "investor_count": 1,
+        "investors": [
+          "thomaspj"
+        ],
+        "avg_weight_pct": 5.52,
+        "direction": "long",
+        "avg_profit_pct": -11.96,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "CRWD",
+        "price": 235.24,
+        "change_pct": 8.3057,
+        "change_abs": 18.04,
+        "high_today": 236.07,
+        "low_today": 221.01,
+        "prev_close": 217.2,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 4102.4653,
+        "pb": 24.9828,
+        "ps": 44.4447,
+        "eps_ttm": null,
+        "revenue_growth": 24.3,
+        "gross_margin": 75.24,
+        "net_margin": 1.08,
+        "roe": 1.29,
+        "debt_equity": 0.1683,
+        "current_ratio": 1.7731,
+        "beta": 1.2370901
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 12,
+        "buy": 33,
+        "hold": 14,
+        "sell": 1,
+        "strong_sell": 1,
+        "total": 61,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "CrowdStrike Holdings, Inc.",
+        "sector": "Technology",
+        "industry": "Technology",
+        "market_cap": 242437.53080716188,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Why CrowdStrike Stock Rocketed Higher Today [Yahoo]",
+        "CrowdStrike’s (CRWD) $44 Billion Zscaler (ZS) Bet Might Pay Off [Yahoo]",
+        "3 Growth Stocks To Own In November 2026 [Yahoo]",
+        "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions [Yahoo]",
+        "CrowdStrike (CRWD) Is Growing ARR and Free Cash Flow as AI Fuels Cybersecurity Demand [Yahoo]"
+      ],
+      "score": 25
+    },
+    {
+      "symbol": "AZN",
+      "watchlist_meta": {
+        "symbol": "AZN",
+        "investor_count": 1,
+        "investors": [
+          "triangulacapital"
+        ],
+        "avg_weight_pct": 5.28,
+        "direction": "long",
+        "avg_profit_pct": 13.14,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "AZN",
+        "price": 182.13,
+        "change_pct": -0.8493,
+        "change_abs": -1.56,
+        "high_today": 184.245,
+        "low_today": 180.28,
+        "prev_close": 183.69,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 25.6461,
+        "pb": 5.7211,
+        "ps": 4.5344,
+        "eps_ttm": null,
+        "revenue_growth": 7.32,
+        "gross_margin": 81.68,
+        "net_margin": 17.68,
+        "roe": 22.28,
+        "debt_equity": 0.6087,
+        "current_ratio": 0.9381,
+        "beta": 1.2622546
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 12,
+        "buy": 16,
+        "hold": 6,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 34,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "AstraZeneca PLC",
+        "sector": "Pharmaceuticals",
+        "industry": "Pharmaceuticals",
+        "market_cap": 216570.150118,
+        "exchange": "LONDON STOCK EXCHANGE",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Novartis vs AstraZeneca: growth, value, and profitability compared [Yahoo]",
+        "AZN's Orpathys-Tagrisso Combo Gets FDA Grants Priority Review [Yahoo]",
+        "4 Oncology Stocks to Watch This World Stomach Cancer Awareness Day [Yahoo]",
+        "Summit Therapeutics: Positive NSCLC Data A Panacea For BLA Rejection (Upgrade) [SeekingAlpha]",
+        "Pinwheel Therapeutics Announces Additional FDA Fast Track Designation for Ciraparantag [Yahoo]"
+      ],
+      "score": 25
+    }
+  ],
+  "alerts_today": [
+    {
+      "symbol": "GOOG",
+      "watchlist_meta": {
+        "symbol": "GOOG",
+        "investor_count": 3,
+        "investors": [
+          "Ouzo83",
+          "Ctalbot44",
+          "thomaspj"
+        ],
+        "avg_weight_pct": 6.17,
+        "direction": "long",
+        "avg_profit_pct": 50.58,
+        "conviction": 43
+      },
+      "quote": {
+        "symbol": "GOOG",
+        "price": 291.78,
+        "change_pct": 7.0988,
+        "change_abs": 19.34,
+        "high_today": 292.46,
+        "low_today": 275.95,
+        "prev_close": 272.44,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 15.2033,
+        "pb": 9.1044,
+        "ps": 7.6063,
+        "eps_ttm": null,
+        "revenue_growth": 22.21,
+        "gross_margin": 60.86,
+        "net_margin": 50.03,
+        "roe": 42.620000000000005,
+        "debt_equity": 0.1229,
+        "current_ratio": 2.0053,
+        "beta": 1.2371945
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 20,
+        "buy": 41,
+        "hold": 7,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 68,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "Alphabet Inc.",
+        "sector": "Media",
+        "industry": "Media",
+        "market_cap": 3628697.0400000005,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks [Yahoo]",
+        "OpenAI Beats Anthropic’s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field [Yahoo]",
+        "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag [Yahoo]",
+        "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO [Yahoo]",
+        "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure [Yahoo]"
+      ],
+      "score": 45
+    },
+    {
+      "symbol": "CRWV",
+      "watchlist_meta": {
+        "symbol": "CRWV",
+        "investor_count": 3,
+        "investors": [
+          "Ouzo83",
+          "Ctalbot44",
+          "michalhla"
+        ],
+        "avg_weight_pct": 1.97,
+        "direction": "long",
+        "avg_profit_pct": -55.21,
+        "conviction": 43
+      },
+      "quote": {
+        "symbol": "CRWV",
+        "price": 47.96,
+        "change_pct": 8.6297,
+        "change_abs": 3.81,
+        "high_today": 48.97,
+        "low_today": 43.16,
+        "prev_close": 44.15,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": null,
+        "pb": 10.7,
+        "ps": 2.4836,
+        "eps_ttm": null,
+        "revenue_growth": 129.56,
+        "gross_margin": 66.75,
+        "net_margin": -25.56,
+        "roe": -58.96,
+        "debt_equity": 6.4849,
+        "current_ratio": 0.4555,
+        "beta": 3.2330725
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 11,
+        "buy": 26,
+        "hold": 13,
+        "sell": 1,
+        "strong_sell": 1,
+        "total": 52,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "CoreWeave, Inc.",
+        "sector": "Technology",
+        "industry": "Technology",
+        "market_cap": 26671.78993964757,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Most Asian stocks rise as traders build on tech rebound [Yahoo]",
+        "CoreWeave's $4.3 billion loan sends a warning to AI stock investors [Yahoo]",
+        "Nvidia-Backed CoreWeave May Exit Nasdaq 100; Nebius Makes The Cut [Yahoo]",
+        "Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut [Yahoo]",
+        "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways [Yahoo]"
+      ],
+      "score": 45
+    },
+    {
+      "symbol": "MU",
+      "watchlist_meta": {
+        "symbol": "MU",
+        "investor_count": 3,
+        "investors": [
+          "Ouzo83",
+          "smudliczek",
+          "JeppeKirkBonde"
+        ],
+        "avg_weight_pct": 1.93,
+        "direction": "long",
+        "avg_profit_pct": 255.95,
+        "conviction": 43
+      },
+      "quote": {
+        "symbol": "MU",
+        "price": 690.46,
+        "change_pct": 6.7254,
+        "change_abs": 43.51,
+        "high_today": 703.4982,
+        "low_today": 669.84,
+        "prev_close": 646.95,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 10.3486,
+        "pb": 7.8202,
+        "ps": 6.602,
+        "eps_ttm": null,
+        "revenue_growth": 256.33,
+        "gross_margin": 80.72,
+        "net_margin": 63.8,
+        "roe": 91.77,
+        "debt_equity": 0.0374,
+        "current_ratio": 3.3138,
+        "beta": 2.5046709
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 18,
+        "buy": 35,
+        "hold": 4,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 57,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "Micron Technology, Inc.",
+        "sector": "Semiconductors",
+        "industry": "Semiconductors",
+        "market_cap": 884433.9315363294,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’ [Yahoo]",
+        "Should You Buy Micron Stock Before Dec. 9? [Yahoo]",
+        "MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028 Peak [Yahoo]",
+        "Asian shares trade mixed after technology stocks led gains on Wall Street [Yahoo]",
+        "Micron Technology (MU) is Officially the #10 Stock Among Hedge Funds [Yahoo]"
+      ],
+      "score": 45
     },
     {
       "symbol": "OCGN",
@@ -3714,17 +3634,17 @@
         ],
         "avg_weight_pct": 0.93,
         "direction": "long",
-        "avg_profit_pct": -70.49,
+        "avg_profit_pct": -71.79,
         "conviction": 14
       },
       "quote": {
         "symbol": "OCGN",
-        "price": 0.783,
-        "change_pct": -7.2495,
-        "change_abs": -0.0612,
-        "high_today": 0.875,
-        "low_today": 0.7601,
-        "prev_close": 0.8442,
+        "price": 0.7366,
+        "change_pct": -5.9259,
+        "change_abs": -0.0464,
+        "high_today": 0.7923,
+        "low_today": 0.6892,
+        "prev_close": 0.783,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
@@ -3732,7 +3652,7 @@
       "fundamentals": {
         "pe_ttm": null,
         "pb": 7.9142,
-        "ps": 53.4346,
+        "ps": 48.4495,
         "eps_ttm": null,
         "revenue_growth": -7.41,
         "gross_margin": null,
@@ -3740,7 +3660,7 @@
         "roe": -1306.71,
         "debt_equity": 0.9676,
         "current_ratio": 1.0563,
-        "beta": 1.8850387
+        "beta": 1.9700496
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -3757,7 +3677,7 @@
         "name": "Ocugen, Inc.",
         "sector": "Biotechnology",
         "industry": "Biotechnology",
-        "market_cap": 265.67705692963756,
+        "market_cap": 249.93322387407414,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -3769,131 +3689,60 @@
       "score": 37
     },
     {
-      "symbol": "PLTR",
+      "symbol": "GEV",
       "watchlist_meta": {
-        "symbol": "PLTR",
-        "investor_count": 2,
-        "investors": [
-          "thomaspj",
-          "JeppeKirkBonde"
-        ],
-        "avg_weight_pct": 6.28,
-        "direction": "long",
-        "avg_profit_pct": 884.57,
-        "conviction": 29
-      },
-      "quote": {
-        "symbol": "PLTR",
-        "price": 172.17,
-        "change_pct": 5.2448,
-        "change_abs": 8.58,
-        "high_today": 173.22,
-        "low_today": 164.8,
-        "prev_close": 163.59,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 113.0639,
-        "pb": 57.3495,
-        "ps": 56.9194,
-        "eps_ttm": null,
-        "revenue_growth": 87.06,
-        "gross_margin": 84.74,
-        "net_margin": 50.34,
-        "roe": 39.839999999999996,
-        "debt_equity": 0,
-        "current_ratio": 7.1098,
-        "beta": 1.7323258
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 12,
-        "buy": 19,
-        "hold": 8,
-        "sell": 1,
-        "strong_sell": 1,
-        "total": 41,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "Palantir Technologies Inc.",
-        "sector": "Technology",
-        "industry": "Technology",
-        "market_cap": 414843.14468826586,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Palantir's new military AI deal has a surprising catch [Yahoo]",
-        "Palantir Stock (PLTR) Has No Room for Error at This Valuation [Yahoo]",
-        "Should You Pick Palantir Over Its Big Tech Rivals? [Yahoo]",
-        "Palantir Stocks Climb 3.72% on $300 Million Poland Defense AI Deal [Yahoo]",
-        "Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push [Yahoo]"
-      ],
-      "score": 35
-    },
-    {
-      "symbol": "DELL",
-      "watchlist_meta": {
-        "symbol": "DELL",
+        "symbol": "GEV",
         "investor_count": 2,
         "investors": [
           "Ouzo83",
-          "smudliczek"
+          "Ctalbot44"
         ],
-        "avg_weight_pct": 2.77,
+        "avg_weight_pct": 10.73,
         "direction": "long",
-        "avg_profit_pct": 114.06,
+        "avg_profit_pct": -1.47,
         "conviction": 29
       },
       "quote": {
-        "symbol": "DELL",
-        "price": 316.96,
-        "change_pct": 6.699,
-        "change_abs": 19.9,
-        "high_today": 317.5,
-        "low_today": 297.1,
-        "prev_close": 297.06,
+        "symbol": "GEV",
+        "price": 776.26,
+        "change_pct": 5.5691,
+        "change_abs": 40.95,
+        "high_today": 777.5,
+        "low_today": 752.8,
+        "prev_close": 735.31,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 12.9992,
-        "pb": 18.5202,
-        "ps": 1.125,
+        "pe_ttm": 18.773,
+        "pb": 15.8639,
+        "ps": 4.4191,
         "eps_ttm": null,
-        "revenue_growth": 72.09,
-        "gross_margin": 20.04,
-        "net_margin": 8.65,
-        "roe": 130.7,
-        "debt_equity": 13.2911,
-        "current_ratio": 0.9104,
-        "beta": 1.6026193
+        "revenue_growth": 16.91,
+        "gross_margin": 21.79,
+        "net_margin": 23.54,
+        "roe": 85.61,
+        "debt_equity": 0.0293,
+        "current_ratio": 0.9815,
+        "beta": 1.2574131
       },
       "analyst": {
         "consensus": "Strong Buy",
-        "strong_buy": 8,
-        "buy": 18,
-        "hold": 10,
-        "sell": 0,
+        "strong_buy": 11,
+        "buy": 24,
+        "hold": 6,
+        "sell": 1,
         "strong_sell": 0,
-        "total": 36,
+        "total": 42,
         "period": "2026-11-01"
       },
       "price_target": {},
       "profile": {
-        "name": "Dell Technologies Inc",
-        "sector": "Technology",
-        "industry": "Technology",
-        "market_cap": 201527.2104435645,
+        "name": "GE Vernova Inc.",
+        "sector": "Electrical Equipment",
+        "industry": "Electrical Equipment",
+        "market_cap": 205458.21623339874,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -3902,13 +3751,83 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip [Yahoo]",
-        "Why DELL Stock Is Rising Today — and Why Analysts Still See 70%+ Upside [Yahoo]",
-        "Don't have time to shop Black Friday? AI will do it for you [Yahoo]",
-        "Dell Stocks Jump 5.28% as $132.3 Billion AI Backlog Keeps Buyers Coming [Yahoo]",
-        "Dell's Strong Results Fail to Ease Concerns About AI Spending Durability, UBS Says [Yahoo]"
+        "Seagate (STX) Is Giving Investors Another Reason to Cheer [Yahoo]",
+        "What Does GE Vernova (GEV) Mean For Investors After New York's $228 Million Wind Push? [Yahoo]",
+        "Top 5 Electricity Infrastructure Stocks to Buy for 2027 [Yahoo]",
+        "Top Analyst Reports for Tesla, GE Vernova & Vertex [Yahoo]",
+        "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase [Yahoo]"
       ],
       "score": 35
+    },
+    {
+      "symbol": "CRWD",
+      "watchlist_meta": {
+        "symbol": "CRWD",
+        "investor_count": 1,
+        "investors": [
+          "thomaspj"
+        ],
+        "avg_weight_pct": 5.52,
+        "direction": "long",
+        "avg_profit_pct": -11.96,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "CRWD",
+        "price": 235.24,
+        "change_pct": 8.3057,
+        "change_abs": 18.04,
+        "high_today": 236.07,
+        "low_today": 221.01,
+        "prev_close": 217.2,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": 4102.4653,
+        "pb": 24.9828,
+        "ps": 44.4447,
+        "eps_ttm": null,
+        "revenue_growth": 24.3,
+        "gross_margin": 75.24,
+        "net_margin": 1.08,
+        "roe": 1.29,
+        "debt_equity": 0.1683,
+        "current_ratio": 1.7731,
+        "beta": 1.2370901
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "strong_buy": 12,
+        "buy": 33,
+        "hold": 14,
+        "sell": 1,
+        "strong_sell": 1,
+        "total": 61,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "CrowdStrike Holdings, Inc.",
+        "sector": "Technology",
+        "industry": "Technology",
+        "market_cap": 242437.53080716188,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Why CrowdStrike Stock Rocketed Higher Today [Yahoo]",
+        "CrowdStrike’s (CRWD) $44 Billion Zscaler (ZS) Bet Might Pay Off [Yahoo]",
+        "3 Growth Stocks To Own In November 2026 [Yahoo]",
+        "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions [Yahoo]",
+        "CrowdStrike (CRWD) Is Growing ARR and Free Cash Flow as AI Fuels Cybersecurity Demand [Yahoo]"
+      ],
+      "score": 25
     },
     {
       "symbol": "SKHY",
@@ -3918,27 +3837,27 @@
         "investors": [
           "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 4.51,
+        "avg_weight_pct": 4.5,
         "direction": "long",
-        "avg_profit_pct": -27.18,
+        "avg_profit_pct": -22.24,
         "conviction": 14
       },
       "quote": {
         "symbol": "SKHY",
-        "price": 119.5,
-        "change_pct": 7.522,
-        "change_abs": 8.36,
-        "high_today": 119.96,
-        "low_today": 112.68,
-        "prev_close": 111.14,
+        "price": 127.46,
+        "change_pct": 6.6611,
+        "change_abs": 7.96,
+        "high_today": 130.53,
+        "low_today": 125.58,
+        "prev_close": 119.5,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 3.9308,
+        "pe_ttm": 4.1436,
         "pb": 3.7297,
-        "ps": 2.7569,
+        "ps": 2.9062,
         "eps_ttm": null,
         "revenue_growth": 220.31,
         "gross_margin": 81.64,
@@ -3946,7 +3865,7 @@
         "roe": 88.31,
         "debt_equity": 0.2054,
         "current_ratio": 1.8582,
-        "beta": 1.7127192
+        "beta": 1.7122685
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -3963,7 +3882,7 @@
         "name": "SK Hynix Inc",
         "sector": "Semiconductors",
         "industry": "Semiconductors",
-        "market_cap": 742546369.995117,
+        "market_cap": 782741187.744141,
         "exchange": "KOREA EXCHANGE (STOCK MARKET)",
         "currency": "KRW"
       },
@@ -3972,81 +3891,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "SK hynix Stocks Jump 5.41% as 100 Trillion Won Payout Plan Sinks In [Yahoo]",
-        "Samsung Electronics Stocks Jump 4.55% as Seoul Rallies on Stabilization Hopes [Yahoo]",
-        "Micron Faces New AI Memory Threat as Huawei Develops HBM Chip [Yahoo]",
-        "This Beaten-Down AI Stock Looks Dirt Cheap at 4 Times Earnings With 130% Upside [Yahoo]",
-        "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade [Yahoo]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "B",
-      "watchlist_meta": {
-        "symbol": "B",
-        "investor_count": 1,
-        "investors": [
-          "JeppeKirkBonde"
-        ],
-        "avg_weight_pct": 3.09,
-        "direction": "long",
-        "avg_profit_pct": 79.25,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "B",
-        "price": 36.54,
-        "change_pct": 5.8517,
-        "change_abs": 2.02,
-        "high_today": 36.63,
-        "low_today": 35.72,
-        "prev_close": 34.52,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 8.7151,
-        "pb": 2.7041,
-        "ps": 2.642,
-        "eps_ttm": null,
-        "revenue_growth": 47.77,
-        "gross_margin": 55.18,
-        "net_margin": 30.32,
-        "roe": 24.060000000000002,
-        "debt_equity": 0.1962,
-        "current_ratio": 2.9216,
-        "beta": 2.574207
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 6,
-        "buy": 9,
-        "hold": 5,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 20,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "Barrick Mining Corp",
-        "sector": "Metals & Mining",
-        "industry": "Metals & Mining",
-        "market_cap": 81171.05354,
-        "exchange": "TORONTO STOCK EXCHANGE",
-        "currency": "USD"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Gold Doesn’t Pay Dividends, but These 3 Gold Mining Stocks Do [Yahoo]",
-        "Bullish Signals Appear Across The Precious Metals Sector [SeekingAlpha]",
-        "What To Expect From November 2026's Job Report [SeekingAlpha]",
-        "Stanley Druckenmiller and 10 Other Big Funds Bought Newmont Last Quarter. Ken Fisher and 5 Others Sold. Who’s Right? [Yahoo]",
-        "Barrick’s CEO meets Mali’s PM for first time since resolution [Yahoo]"
+        "5 Best Data Storage Stocks To Buy for 2027 [Yahoo]",
+        "SK Hynix Jumps 9%, Micron Surges 8% as Memory Rally Extends Ahead of Jensen Huang’s Congress Hearings; SanDisk Climbs 5% [Yahoo]",
+        "Alphabet Soars 6% as Morgan Stanley Adds It to Buy List, Says “Correction Is Over” [Yahoo]",
+        "SK Hynix Jumped 11% in Seoul. Roughly One-Fifth of This South Korea ETF Is Riding on the Stock [Yahoo]",
+        "SK hynix Stocks Soar 11.44% as Buyback Doubles and Seoul Rallies [Yahoo]"
       ],
       "score": 25
     },
@@ -4060,17 +3909,17 @@
         ],
         "avg_weight_pct": 3.05,
         "direction": "long",
-        "avg_profit_pct": -6.22,
+        "avg_profit_pct": 1.41,
         "conviction": 14
       },
       "quote": {
         "symbol": "RKLB",
-        "price": 50.88,
-        "change_pct": 8.2093,
-        "change_abs": 3.86,
-        "high_today": 50.95,
-        "low_today": 47.471,
-        "prev_close": 47.02,
+        "price": 54.27,
+        "change_pct": 6.6627,
+        "change_abs": 3.39,
+        "high_today": 55.07,
+        "low_today": 51,
+        "prev_close": 50.88,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
@@ -4078,7 +3927,7 @@
       "fundamentals": {
         "pe_ttm": null,
         "pb": 21.6411,
-        "ps": 36.4636,
+        "ps": 38.893,
         "eps_ttm": null,
         "revenue_growth": 59.03,
         "gross_margin": 36.21,
@@ -4086,7 +3935,7 @@
         "roe": -6.83,
         "debt_equity": 0.0982,
         "current_ratio": 4.0826,
-        "beta": 3.3240433
+        "beta": 3.315587
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -4103,7 +3952,7 @@
         "name": "Rocket Lab Corp",
         "sector": "Aerospace & Defense",
         "industry": "Aerospace & Defense",
-        "market_cap": 32157.22548909571,
+        "market_cap": 34299.77686583668,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -4112,81 +3961,11 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Nvidia’s Key Man Problem [Yahoo]",
-        "Rocket Lab (RKLB) Completed Its 101st Electron Launch [Yahoo]",
-        "AST SpaceMobile Gains 2% Despite Berenberg’s Price Target Cut to $30, Rocket Lab Climbs 5% After Electron Launch; Cathie Wood-Backed SpaceX Rises 3% [Yahoo]",
-        "SpaceX Cratered 13.5% This Month: Near 300% Returns to Materialize at Today’s Price According to this Pro Analyst [Yahoo]",
-        "Rocket Lab Secures $515 Million in Neutron Launch Orders Ahead of 2027 Debut [Yahoo]"
-      ],
-      "score": 25
-    },
-    {
-      "symbol": "INTR",
-      "watchlist_meta": {
-        "symbol": "INTR",
-        "investor_count": 1,
-        "investors": [
-          "triangulacapital"
-        ],
-        "avg_weight_pct": 1.88,
-        "direction": "long",
-        "avg_profit_pct": -30.79,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "INTR",
-        "price": 4.66,
-        "change_pct": 16.2095,
-        "change_abs": 0.65,
-        "high_today": 4.77,
-        "low_today": 4.58,
-        "prev_close": 4.01,
-        "high_52w": null,
-        "low_52w": null,
-        "source": "finnhub"
-      },
-      "fundamentals": {
-        "pe_ttm": 7.1849,
-        "pb": 2.0755,
-        "ps": null,
-        "eps_ttm": null,
-        "revenue_growth": null,
-        "gross_margin": null,
-        "net_margin": null,
-        "roe": 15.409999999999998,
-        "debt_equity": 1.7785,
-        "current_ratio": null,
-        "beta": 1.0204693
-      },
-      "analyst": {
-        "consensus": "Strong Buy",
-        "strong_buy": 3,
-        "buy": 8,
-        "hold": 4,
-        "sell": 1,
-        "strong_sell": 0,
-        "total": 16,
-        "period": "2026-11-01"
-      },
-      "price_target": {},
-      "profile": {
-        "name": "Inter & Co Inc",
-        "sector": "Banking",
-        "industry": "Banking",
-        "market_cap": 2050.4245887630927,
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "currency": "BRL"
-      },
-      "valuation": {
-        "fair_value": null,
-        "margin_of_safety_pct": null
-      },
-      "news": [
-        "Inter & Co (INTR) Stock Looks Cheap Relative To Current Earnings [Yahoo]",
-        "Premarket Movers on Nov. 27: Gainers and Losers [ChartMill]",
-        "Inter (INTR) Stock Jumps 14.5% Premarket: Latin American Stocks Rally [Yahoo]",
-        "Nu Holdings (NU) Stock Jumps 8.3% Premarket Without Company News [Yahoo]",
-        "Shares of integrated oil and gas companies are trading lower amid energy price declines after Iran's foreign minister said that the government has agreed to an accelerated two-day timeline to reopen the Strait of Hormuz that could be enacted if the U.S. meets its demands. [Benzinga]"
+        "Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6% [Yahoo]",
+        "Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind [Yahoo]",
+        "Rocket Lab Stock Jumps. Its Next Big Growth Driver Is Still Waiting in the Wings [Yahoo]",
+        "Can ASTS Cut Its Launch Reliance With the Planned Blacklift Rocket? [Yahoo]",
+        "Cantor Says RKLB Stock Is ‘Materially Undervalued,’ Sees This As A ‘Great Entry Point’ [Yahoo]"
       ],
       "score": 25
     },
@@ -4200,25 +3979,25 @@
         ],
         "avg_weight_pct": 1.01,
         "direction": "long",
-        "avg_profit_pct": -35.9,
+        "avg_profit_pct": -28.49,
         "conviction": 14
       },
       "quote": {
         "symbol": "WDC",
-        "price": 292.11,
-        "change_pct": 7.216,
-        "change_abs": 19.66,
-        "high_today": 292.6,
-        "low_today": 278.55,
-        "prev_close": 272.45,
+        "price": 321.63,
+        "change_pct": 10.1058,
+        "change_abs": 29.52,
+        "high_today": 324.36,
+        "low_today": 307.95,
+        "prev_close": 292.11,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 9.2819,
+        "pe_ttm": 9.6863,
         "pb": 22.4549,
-        "ps": 6.4227,
+        "ps": 6.7025,
         "eps_ttm": null,
         "revenue_growth": 43.02,
         "gross_margin": 52.6,
@@ -4226,7 +4005,7 @@
         "roe": 113.77,
         "debt_equity": 0.1187,
         "current_ratio": 1.3288,
-        "beta": 2.3993511
+        "beta": 2.3720222
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -4252,77 +4031,81 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Western Digital Stock Gets A Lift From AI Storage Demand [Yahoo]",
-        "SanDisk Stocks Jump 12.85% After Kioxia and Nvidia Stretch GPU Memory With SSDs [Yahoo]",
-        "SanDisk Surges 16% as Memory Stocks Extend Their Rebound: Can SNDK Stock Blast Through $100 Before 2026 Ends? [Yahoo]",
-        "SanDisk Jumps 10% as Investors Return to Beaten-Down Memory Stocks; Micron and SK Hynix Rise 6% Despite TrendForce DRAM Warning [Yahoo]",
-        "Why SanDisk’s Path to $170 in 2027 Hinges on One Test of Its Multi-Year Contracts [Yahoo]"
+        "Seagate Technology Sees Widening Storage Gap, Plans Bigger Buybacks [Yahoo]",
+        "5 Best Data Storage Stocks To Buy for 2027 [Yahoo]",
+        "S&P 500 Top Movers: Gainers and Losers in Today's US Session [ChartMill]",
+        "Western Digital: Why The Market Doesn't Like It Despite A Strong Growth Outlook [SeekingAlpha]",
+        "Western Digital Stocks Surge 8.96% as Storage Names Extend Rebound [Yahoo]"
       ],
       "score": 25
     },
     {
-      "symbol": "GGB",
+      "symbol": "GOOGL",
       "watchlist_meta": {
-        "symbol": "GGB",
+        "symbol": "GOOGL",
         "investor_count": 1,
         "investors": [
           "smudliczek"
         ],
-        "avg_weight_pct": 0.84,
+        "avg_weight_pct": 0.9,
         "direction": "long",
-        "avg_profit_pct": 3.46,
+        "avg_profit_pct": 79.45,
         "conviction": 14
       },
       "quote": {
-        "symbol": "GGB",
-        "price": 4.78,
-        "change_pct": 6.9351,
-        "change_abs": 0.31,
-        "high_today": 4.82,
-        "low_today": 4.71,
-        "prev_close": 4.47,
+        "symbol": "GOOGL",
+        "price": 295.16,
+        "change_pct": 7.3465,
+        "change_abs": 20.2,
+        "high_today": 296,
+        "low_today": 278.3,
+        "prev_close": 274.96,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 21.7728,
-        "pb": 0.7113,
-        "ps": 1.4083,
+        "pe_ttm": 15.2033,
+        "pb": 9.1044,
+        "ps": 7.6063,
         "eps_ttm": null,
-        "revenue_growth": 2.92,
-        "gross_margin": 14.81,
-        "net_margin": 7.1,
-        "roe": 4.17,
-        "debt_equity": 0.2906,
-        "current_ratio": 2.8931,
-        "beta": 0.33559096
+        "revenue_growth": 22.21,
+        "gross_margin": 60.86,
+        "net_margin": 50.03,
+        "roe": 42.620000000000005,
+        "debt_equity": 0.1229,
+        "current_ratio": 2.0053,
+        "beta": 1.2371945
       },
       "analyst": {
         "consensus": "Strong Buy",
-        "strong_buy": 4,
-        "buy": 11,
-        "hold": 6,
+        "strong_buy": 20,
+        "buy": 41,
+        "hold": 7,
         "sell": 0,
         "strong_sell": 0,
-        "total": 21,
+        "total": 68,
         "period": "2026-11-01"
       },
       "price_target": {},
       "profile": {
-        "name": "Gerdau SA",
-        "sector": "Metals & Mining",
-        "industry": "Metals & Mining",
-        "market_cap": 48707.505757,
-        "exchange": "B3 S.A.",
-        "currency": "BRL"
+        "name": "Alphabet Inc.",
+        "sector": "Media",
+        "industry": "Media",
+        "market_cap": 3628697.0400000005,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
       },
       "valuation": {
         "fair_value": null,
         "margin_of_safety_pct": null
       },
       "news": [
-        "Gerdau (BOVESPA:GGBR4) Stock Draws Fresh Price Target Split As Fair Value Gets A Bump [Yahoo]"
+        "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks [Yahoo]",
+        "OpenAI Beats Anthropic’s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field [Yahoo]",
+        "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag [Yahoo]",
+        "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO [Yahoo]",
+        "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure [Yahoo]"
       ],
       "score": 25
     },
@@ -4336,17 +4119,17 @@
         ],
         "avg_weight_pct": 0.54,
         "direction": "long",
-        "avg_profit_pct": 154.77,
+        "avg_profit_pct": 176.59,
         "conviction": 14
       },
       "quote": {
         "symbol": "RIOT",
-        "price": 17.65,
-        "change_pct": 6.006,
-        "change_abs": 1,
-        "high_today": 17.67,
-        "low_today": 16.352,
-        "prev_close": 16.65,
+        "price": 18.83,
+        "change_pct": 6.6856,
+        "change_abs": 1.18,
+        "high_today": 18.965,
+        "low_today": 17.58,
+        "prev_close": 17.65,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
@@ -4354,7 +4137,7 @@
       "fundamentals": {
         "pe_ttm": null,
         "pb": 1.6481,
-        "ps": 9.6529,
+        "ps": 10.4691,
         "eps_ttm": null,
         "revenue_growth": 6.05,
         "gross_margin": 23.86,
@@ -4362,7 +4145,7 @@
         "roe": -59.47,
         "debt_equity": 0.2941,
         "current_ratio": 0.9552,
-        "beta": 3.9056745
+        "beta": 3.9628625
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -4379,7 +4162,7 @@
         "name": "Riot Platforms, Inc.",
         "sector": "Technology",
         "industry": "Technology",
-        "market_cap": 6621.996741351351,
+        "market_cap": 7064.713813172806,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -4387,9 +4170,7 @@
         "fair_value": null,
         "margin_of_safety_pct": null
       },
-      "news": [
-        "Securitize shares are trading higher after Rosenblatt initiated its coverage on the stock with a Buy rating and announced a price target of $14. [Benzinga]"
-      ],
+      "news": [],
       "score": 25
     },
     {
@@ -4402,25 +4183,25 @@
         ],
         "avg_weight_pct": 0.34,
         "direction": "long",
-        "avg_profit_pct": 98.89,
+        "avg_profit_pct": 119.01,
         "conviction": 14
       },
       "quote": {
         "symbol": "COHR",
-        "price": 223.79,
-        "change_pct": 14.068,
-        "change_abs": 27.6,
-        "high_today": 224.19,
-        "low_today": 207.2401,
-        "prev_close": 196.19,
+        "price": 242.64,
+        "change_pct": 8.4231,
+        "change_abs": 18.85,
+        "high_today": 247.36,
+        "low_today": 230.42,
+        "prev_close": 223.79,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 40.1126,
+        "pe_ttm": 45.7556,
         "pb": 7.0779,
-        "ps": 4.8869,
+        "ps": 5.5744,
         "eps_ttm": null,
         "revenue_growth": 30.84,
         "gross_margin": 38.16,
@@ -4428,7 +4209,7 @@
         "roe": 9.3,
         "debt_equity": 0.2955,
         "current_ratio": 2.4267,
-        "beta": 2.2092264
+        "beta": 2.1763988
       },
       "analyst": {
         "consensus": "Strong Buy",
@@ -4445,7 +4226,7 @@
         "name": "Coherent Corp.",
         "sector": "Electrical Equipment",
         "industry": "Electrical Equipment",
-        "market_cap": 44077.38336655217,
+        "market_cap": 47790.0524875528,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -4454,13 +4235,83 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7% [Yahoo]",
-        "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade [Yahoo]",
-        "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck [Yahoo]",
-        "S&P 500 Premarket Gainers on Nov. 27 Led by Technology and Semiconductor Stocks [ChartMill]",
-        "What To Expect From November 2026's Job Report [SeekingAlpha]"
+        "Top Analyst Reports for Tesla, GE Vernova & Vertex [Yahoo]",
+        "S&P 500 Top Movers: Gainers and Losers in Today's US Session [ChartMill]",
+        "Coherent (COHR) Stock Looks About Right On Fresh AI Optics News [Yahoo]",
+        "Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound [Yahoo]",
+        "Coherent Cascaded 40% Lower Over 6 Months: This Massive Bank Predicts 96% Gains From Here [Yahoo]"
       ],
       "score": 25
+    },
+    {
+      "symbol": "ASTS",
+      "watchlist_meta": {
+        "symbol": "ASTS",
+        "investor_count": 1,
+        "investors": [
+          "michalhla"
+        ],
+        "avg_weight_pct": 2.49,
+        "direction": "long",
+        "avg_profit_pct": 8.27,
+        "conviction": 14
+      },
+      "quote": {
+        "symbol": "ASTS",
+        "price": 28.59,
+        "change_pct": 6.4804,
+        "change_abs": 1.74,
+        "high_today": 29.99,
+        "low_today": 26.5493,
+        "prev_close": 26.85,
+        "high_52w": null,
+        "low_52w": null,
+        "source": "finnhub"
+      },
+      "fundamentals": {
+        "pe_ttm": null,
+        "pb": 14.4908,
+        "ps": 80.8036,
+        "eps_ttm": null,
+        "revenue_growth": 671.04,
+        "gross_margin": 37.05,
+        "net_margin": -439.71,
+        "roe": -33.32,
+        "debt_equity": 1.2053,
+        "current_ratio": 16.3526,
+        "beta": 3.172069
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "strong_buy": 2,
+        "buy": 9,
+        "hold": 9,
+        "sell": 2,
+        "strong_sell": 0,
+        "total": 22,
+        "period": "2026-11-01"
+      },
+      "price_target": {},
+      "profile": {
+        "name": "AST SpaceMobile, Inc.",
+        "sector": "Telecommunication",
+        "industry": "Telecommunication",
+        "market_cap": 11153.235476480446,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "currency": "USD"
+      },
+      "valuation": {
+        "fair_value": null,
+        "margin_of_safety_pct": null
+      },
+      "news": [
+        "Why AST SpaceMobile Stock Just Popped [Yahoo]",
+        "AST SpaceMobile Gets an Upgrade With a Catch [Yahoo]",
+        "Barclays upgrades ViaSat, AST SpaceMobile as spectrum drives sector value [Yahoo]",
+        "Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind [Yahoo]",
+        "Can ASTS Cut Its Launch Reliance With the Planned Blacklift Rocket? [Yahoo]"
+      ],
+      "score": 18
     },
     {
       "symbol": "BE",
@@ -4470,27 +4321,27 @@
         "investors": [
           "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 2.41,
+        "avg_weight_pct": 1.89,
         "direction": "long",
-        "avg_profit_pct": -32.64,
+        "avg_profit_pct": -19.89,
         "conviction": 14
       },
       "quote": {
         "symbol": "BE",
-        "price": 163.02,
-        "change_pct": 6.6257,
-        "change_abs": 10.13,
-        "high_today": 163.15,
-        "low_today": 153.1101,
-        "prev_close": 152.89,
+        "price": 192.42,
+        "change_pct": 18.0346,
+        "change_abs": 29.4,
+        "high_today": 194.8,
+        "low_today": 167.1348,
+        "prev_close": 163.02,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
-        "pe_ttm": 91.7706,
+        "pe_ttm": 100.2586,
         "pb": 26.736,
-        "ps": 12.4193,
+        "ps": 13.568,
         "eps_ttm": null,
         "revenue_growth": 110.59,
         "gross_margin": 32.33,
@@ -4498,7 +4349,7 @@
         "roe": 39.6,
         "debt_equity": 3.7298,
         "current_ratio": 5.9801,
-        "beta": 3.866705
+        "beta": 3.8566642
       },
       "analyst": {
         "consensus": "Buy",
@@ -4515,7 +4366,7 @@
         "name": "Bloom Energy Corporation",
         "sector": "Electrical Equipment",
         "industry": "Electrical Equipment",
-        "market_cap": 48197.95133256643,
+        "market_cap": 56890.25932687375,
         "exchange": "NEW YORK STOCK EXCHANGE, INC.",
         "currency": "USD"
       },
@@ -4524,68 +4375,59 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Is Bloom Energy Stock A Buy At Today's Price? [Yahoo]",
-        "Target $140 Entries, $240 Exits After Ken Griffin and Citadel’s Distressed Bloom Energy Buy [Yahoo]",
-        "T1 Energy (TE) Stock Is Up 21.4% Today Without Company News [Yahoo]",
-        "Bloom Energy Corporation (BE) is Positioned for Margin Expansion [Yahoo]",
-        "Plug Power Surges 8% Amid Turnaround Hope: Was $1 the Permanent Floor for PLUG Stock? [Yahoo]"
+        "Bloom Energy (BE) Just Had One of Its Biggest Days Yet [Yahoo]",
+        "UBS spots golden buying opportunity in an energy stock down 50% [Yahoo]",
+        "Seagate (STX) Is Giving Investors Another Reason to Cheer [Yahoo]",
+        "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: ‘We Got Conviction’ [Yahoo]",
+        "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500 [Yahoo]"
       ],
       "score": 18
     },
     {
-      "symbol": "INTC",
+      "symbol": "ANT",
       "watchlist_meta": {
-        "symbol": "INTC",
+        "symbol": "ANT",
         "investor_count": 1,
         "investors": [
-          "Ctalbot44"
+          "JeppeKirkBonde"
         ],
-        "avg_weight_pct": 4.82,
+        "avg_weight_pct": 0.54,
         "direction": "long",
-        "avg_profit_pct": 20.57,
+        "avg_profit_pct": 3.48,
         "conviction": 14
       },
       "quote": {
-        "symbol": "INTC",
-        "price": 57.4,
-        "change_pct": 5.3791,
-        "change_abs": 2.93,
-        "high_today": 58.38,
-        "low_today": 54.55,
-        "prev_close": 54.47,
+        "symbol": "ANT",
+        "price": 106.45,
+        "change_pct": 15.8576,
+        "change_abs": 14.57,
+        "high_today": 109,
+        "low_today": 95.66,
+        "prev_close": 91.88,
         "high_52w": null,
         "low_52w": null,
         "source": "finnhub"
       },
       "fundamentals": {
         "pe_ttm": null,
-        "pb": 1.531,
-        "ps": 5.0064,
+        "pb": null,
+        "ps": 34.8089,
         "eps_ttm": null,
-        "revenue_growth": 12.08,
-        "gross_margin": 39.9,
-        "net_margin": -20.09,
-        "roe": -11.24,
-        "debt_equity": 0.4076,
-        "current_ratio": 2.017,
-        "beta": 2.4639146
+        "revenue_growth": null,
+        "gross_margin": null,
+        "net_margin": -342.66,
+        "roe": null,
+        "debt_equity": null,
+        "current_ratio": 8.4295,
+        "beta": null
       },
-      "analyst": {
-        "consensus": "Hold",
-        "strong_buy": 4,
-        "buy": 12,
-        "hold": 38,
-        "sell": 1,
-        "strong_sell": 0,
-        "total": 55,
-        "period": "2026-11-01"
-      },
+      "analyst": {},
       "price_target": {},
       "profile": {
-        "name": "Intel Corp",
-        "sector": "Semiconductors",
-        "industry": "Semiconductors",
-        "market_cap": 305081.0068369965,
+        "name": "Anthropic, PBC",
+        "sector": "Technology",
+        "industry": "Technology",
+        "market_cap": 1422879.0285878086,
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
         "currency": "USD"
       },
@@ -4594,69 +4436,12 @@
         "margin_of_safety_pct": null
       },
       "news": [
-        "Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push [Yahoo]",
-        "I Tested More Than 100 Trading Strategies With AI. Most Of Them Failed, And The Reasons Why Were More Interesting Than The Winners [Yahoo]",
-        "Skyworks (SWKS) Stock Is Up 6.5% Today Along With Chip Rally [Yahoo]",
-        "SEALSQ (LAES) Stock Is Up 22.0% Today Without Company News [Yahoo]",
-        "No Threat to TSMC Before 2028: Intel’s Foundry Gap Is Still Huge [Yahoo]"
+        "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify [Yahoo]",
+        "Rubrik Posts Strong Earnings. Why the Stock Fell Anyway. [Yahoo]",
+        "Nvidia-Backed CoreWeave May Exit Nasdaq 100; Nebius Makes The Cut [Yahoo]",
+        "Anthropic jumps above $100 a share for first time since IPO [Yahoo]",
+        "OpenAI and Anthropic hit the brakes: Is AI moving too fast? [Yahoo]"
       ],
-      "score": 10
-    },
-    {
-      "symbol": "6146.T",
-      "watchlist_meta": {
-        "symbol": "6146.T",
-        "investor_count": 1,
-        "investors": [
-          "smudliczek"
-        ],
-        "avg_weight_pct": 1.98,
-        "direction": "long",
-        "avg_profit_pct": -14.63,
-        "conviction": 14
-      },
-      "quote": {
-        "symbol": "6146.T",
-        "price": 44280.0,
-        "change_pct": 5.18,
-        "change_abs": 2180.0,
-        "high_today": null,
-        "low_today": null,
-        "prev_close": 42100.0,
-        "high_52w": 91680.0,
-        "low_52w": 37210.0,
-        "source": "yfinance"
-      },
-      "fundamentals": {
-        "pe_ttm": 28.696785,
-        "pb": 7.6438847,
-        "ps": 9.62077,
-        "eps_ttm": 1543.03,
-        "revenue_growth": 0.364,
-        "gross_margin": 0.71361,
-        "net_margin": 0.32033002,
-        "roe": 0.27926,
-        "debt_equity": null,
-        "current_ratio": 2.944,
-        "beta": 1.037
-      },
-      "analyst": {},
-      "price_target": {},
-      "profile": {
-        "name": "Disco Corporation",
-        "sector": "Technology",
-        "industry": "Semiconductor Equipment & Materials",
-        "market_cap": 4804708925440,
-        "exchange": "JPX",
-        "currency": "JPY"
-      },
-      "valuation": {
-        "fair_value": 43204.84,
-        "margin_of_safety_pct": 2.5,
-        "fair_pe_method": 43204.84,
-        "discount_to_sector_pe": 2.5
-      },
-      "news": [],
       "score": 10
     }
   ]
